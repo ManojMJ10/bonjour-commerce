@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install French speech synthesis
-        run: python -m pip install piper-tts==1.9.0
+        run: python -m pip install piper-tts==1.9.0 imageio-ffmpeg==0.6.0
       - name: Build and verify course
         run: |
           node --check app.js

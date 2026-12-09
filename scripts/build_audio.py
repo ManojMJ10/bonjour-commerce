@@ -8,11 +8,13 @@ from tempfile import TemporaryDirectory
 from urllib.request import urlretrieve
 import wave
 
+from imageio_ffmpeg import get_ffmpeg_exe
 from piper_tts import PiperVoice
 
 VOICE = "fr_FR-siwis-medium.onnx"
 MODEL_BASE = "https://huggingface.co/rhasspy/piper-voices/resolve/49a0d23f04e055f1766e5ad15ea2d121a90fa17a/fr/fr_FR/siwis/medium/"
 PREVIEW = "Bonjour ! Vous avez une minute ?"
+FFMPEG = get_ffmpeg_exe()
 
 
 def lines_for_audio(course):
@@ -33,7 +35,7 @@ def make_clip(voice, text, destination):
         voice.synthesize_wav(spoken, track)
     subprocess.run(
         [
-            "ffmpeg", "-v", "error", "-f", "wav", "-i", "pipe:0",
+            FFMPEG, "-v", "error", "-f", "wav", "-i", "pipe:0",
             "-c:a", "libmp3lame", "-b:a", "48k", str(destination),
         ],
         input=buffer.getvalue(),
