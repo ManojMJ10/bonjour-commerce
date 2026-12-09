@@ -1,0 +1,234 @@
+[
+  {
+    "title": "Formal and informal address",
+    "notes": "Use the formal pronoun with a new shopkeeper or a group. Use the informal pronoun with someone you already address informally.",
+    "examples": [
+      {
+        "fr": "Vous avez une minute ?",
+        "en": "Do you have a minute? (formal)"
+      },
+      {
+        "fr": "Tu as une minute ?",
+        "en": "Do you have a minute? (informal)"
+      }
+    ]
+  },
+  {
+    "title": "Gender and definite and indefinite articles",
+    "notes": "Learn the noun and its article together. An indefinite article introduces one example of a type. A definite article identifies the item the listener already knows.",
+    "examples": [
+      {
+        "fr": "une carte",
+        "en": "a card"
+      },
+      {
+        "fr": "la carte",
+        "en": "the card"
+      },
+      {
+        "fr": "un reçu",
+        "en": "a receipt"
+      },
+      {
+        "fr": "le reçu",
+        "en": "the receipt"
+      }
+    ]
+  },
+  {
+    "title": "Singular and plural",
+    "notes": "Use plural articles when the expression refers to multiple items. The written plural ending is frequently silent, so listen for the article and the surrounding words.",
+    "examples": [
+      {
+        "fr": "Voici une carte.",
+        "en": "Here’s one card."
+      },
+      {
+        "fr": "Voici des cartes.",
+        "en": "Here are some cards."
+      },
+      {
+        "fr": "Les cartes sont prêtes.",
+        "en": "The cards are ready."
+      }
+    ]
+  },
+  {
+    "title": "Present tense of être",
+    "notes": "Use the present form of ‘to be’ to describe the shopkeeper’s availability or the state of an order. The form changes with the speaker or subject.",
+    "examples": [
+      {
+        "fr": "Vous êtes disponible ?",
+        "en": "Are you available?"
+      },
+      {
+        "fr": "La commande est prête.",
+        "en": "The order is ready."
+      }
+    ]
+  },
+  {
+    "title": "Present tense of avoir",
+    "notes": "Use the verb ‘to have’ for time, objects, and questions. A rising tone works well in a short spoken question.",
+    "examples": [
+      {
+        "fr": "Vous avez une minute ?",
+        "en": "Do you have a minute?"
+      },
+      {
+        "fr": "J’ai une carte à vous montrer.",
+        "en": "I have a card to show you."
+      }
+    ]
+  },
+  {
+    "title": "Pouvoir and vouloir",
+    "notes": "Both verbs can be followed by an infinitive. Use the first to offer a possibility. Use the second to ask what the owner wants to do.",
+    "examples": [
+      {
+        "fr": "Je peux vous montrer la carte.",
+        "en": "I can show you the card."
+      },
+      {
+        "fr": "Vous voulez essayer le code QR ?",
+        "en": "Would you like to try the QR code?"
+      }
+    ]
+  },
+  {
+    "title": "Faire and aller",
+    "notes": "Use the verb for doing to talk about a test or a demonstration. The verb for going with an infinitive describes a step you’re about to take.",
+    "examples": [
+      {
+        "fr": "On fait un essai ?",
+        "en": "Shall we try it?"
+      },
+      {
+        "fr": "Je vais vérifier le lien.",
+        "en": "I’m going to check the link."
+      }
+    ]
+  },
+  {
+    "title": "Polite conditional",
+    "notes": "Use the conditional for a suggestion or a soft request. Listen for the ending in each example and note the action verb that follows.",
+    "examples": [
+      {
+        "fr": "Vous pourriez poser la carte ici.",
+        "en": "You could put the card here."
+      },
+      {
+        "fr": "Je voudrais vous présenter une carte.",
+        "en": "I’d like to show you a card."
+      }
+    ]
+  },
+  {
+    "title": "Question forms",
+    "notes": "In everyday speech, a rise in intonation can turn a statement into a question. You can also use a question marker or invert the verb and subject in a more formal question.",
+    "examples": [
+      {
+        "fr": "Vous gérez la fiche ?",
+        "en": "Do you manage the listing?"
+      },
+      {
+        "fr": "Est-ce que vous gérez la fiche ?",
+        "en": "Do you manage the listing?"
+      },
+      {
+        "fr": "Gérez-vous la fiche ?",
+        "en": "Do you manage the listing?"
+      }
+    ]
+  },
+  {
+    "title": "Negation",
+    "notes": "The formal written negative surrounds the conjugated verb. During a shop visit, listen for the second half even if the opening part is quiet.",
+    "examples": [
+      {
+        "fr": "Le lien ne s’ouvre pas.",
+        "en": "The link won’t open."
+      },
+      {
+        "fr": "Je ne garantis pas le nombre d’avis.",
+        "en": "I don’t guarantee the number of reviews."
+      }
+    ]
+  },
+  {
+    "title": "Possessive adjectives",
+    "notes": "Choose the possessive form to agree with the item and reflect who it belongs to. The formal second-person singular and plural share the same forms.",
+    "examples": [
+      {
+        "fr": "votre boutique",
+        "en": "your shop"
+      },
+      {
+        "fr": "vos clients",
+        "en": "your customers"
+      },
+      {
+        "fr": "mon devis",
+        "en": "my quote"
+      },
+      {
+        "fr": "ma carte",
+        "en": "my card"
+      }
+    ]
+  },
+  {
+    "title": "Demonstrative adjectives",
+    "notes": "The form used for ‘this’ changes with the noun. Use the third example’s form before a masculine word beginning with a vowel sound.",
+    "examples": [
+      {
+        "fr": "cette carte",
+        "en": "this card"
+      },
+      {
+        "fr": "ce formulaire",
+        "en": "this form"
+      },
+      {
+        "fr": "cet établissement",
+        "en": "this business"
+      },
+      {
+        "fr": "ces modèles",
+        "en": "these designs"
+      }
+    ]
+  },
+  {
+    "title": "Future and commitments",
+    "notes": "The near future uses the present form of the verb for going followed by an infinitive. The simple future is also useful for confirming delivery and follow-up.",
+    "examples": [
+      {
+        "fr": "Je vais vous envoyer le devis.",
+        "en": "I’m going to send you the quote."
+      },
+      {
+        "fr": "Je vous confirmerai la date de livraison.",
+        "en": "I’ll confirm the delivery date."
+      }
+    ]
+  },
+  {
+    "title": "Business verbs",
+    "notes": "Learn each verb with a common object. These phrases cover offering a product, placing an order, and confirming delivery.",
+    "examples": [
+      {
+        "fr": "proposer une carte",
+        "en": "to offer a card"
+      },
+      {
+        "fr": "passer une commande",
+        "en": "to place an order"
+      },
+      {
+        "fr": "confirmer la livraison",
+        "en": "to confirm delivery"
+      }
+    ]
+  }
+]

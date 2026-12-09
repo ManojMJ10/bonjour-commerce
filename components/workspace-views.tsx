@@ -6,6 +6,7 @@ import { activeStreak, dateKey, type Progress } from "@/lib/progress";
 import { assessments, groups, interpretations, lessons, normalize, uniqueItems } from "@/lib/course";
 import { DaySelect, Panel, Quiz, ViewHeading } from "./activities";
 import { ExpressionRow } from "./study";
+import grammar from "@/content/grammar-reference.json";
 
 export function Overview({ progress }: { progress: Progress }) {
   const [now] = useState(() => new Date());
@@ -118,6 +119,7 @@ export function GrammarLibrary({ day, change }: { day: number; change: (day: num
   const [search, setSearch] = useState("");
   const topic = lessons[day - 1].grammar;
   const query = normalize(search);
+  const references = grammar.filter((entry) => normalize(entry.title + " " + entry.notes).includes(query));
   return <>
     <ViewHeading title="Grammar library" text="Find the grammar you need for a particular moment in a shop visit." />
     <div className="filters">
@@ -134,6 +136,13 @@ export function GrammarLibrary({ day, change }: { day: number; change: (day: num
       <p className="panel-intro">{topic.notes}</p>
       {topic.examples.map((item) => <ExpressionRow key={item.fr} item={item} />)}
     </Panel>}
+    {references.length > 0 && <div className="mt-4"><Panel title="Essential grammar reference" icon={<BookOpen size={19} />}>
+      {references.map((entry) => <details className="study-section" key={entry.title}>
+        <summary>{entry.title}</summary>
+        <p className="panel-intro">{entry.notes}</p>
+        {entry.examples.map((item) => <ExpressionRow key={item.fr} item={item} />)}
+      </details>)}
+    </Panel></div>}
   </>;
 }
 
