@@ -53,8 +53,8 @@ test("Speech dispatches the French (France) voice at normal and slow speeds", as
     Object.defineProperty(window, "speechRequests", { value: requests });
   });
   await page.goto("./");
-  await page.getByRole("button", { name: "Play un commerce", exact: true }).click();
-  await page.getByRole("button", { name: "Play slowly un commerce", exact: true }).click();
+  await page.locator("#lesson-expressions").getByRole("button", { name: "Play un commerce", exact: true }).click();
+  await page.locator("#lesson-expressions").getByRole("button", { name: "Play slowly un commerce", exact: true }).click();
   const requests = await page.evaluate(() => Reflect.get(window, "speechRequests"));
   expect(requests).toEqual([
     { text: "un commerce", language: "fr-FR", voice: "fr", rate: 1 },
