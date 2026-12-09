@@ -200,7 +200,7 @@ export function Dashboard() {
     {item && <StudyDialog key={item.fr} item={item} close={() => setItem(null)} save={(expression) => {
       const key = cardKey(expression.fr);
       const success = update((previous) => ({ ...previous, deck: { ...previous.deck, [key]: {
-        due: Date.now(), streak: 0, ...previous.deck[key], ...expression,
+        ...(previous.deck[key] ?? { due: Date.now(), streak: 0 }), ...expression,
       } } }));
       setItem(null);
       if (success) announce("Saved to flashcards.");

@@ -6,7 +6,7 @@ This development branch starts with a working Day 1. See [the development plan](
 
 ## Run or validate
 
-Install Node.js 22 or newer and npm. Run `npm install` and `npm run dev`, then open `http://localhost:3000`. Use `npm run lint`, `npm run typecheck`, and `npm run build` to validate the application. After building, install Playwright Chromium with `npx playwright install chromium` and run `npm test` with Python 3 available.
+Install Node.js 22 or newer and npm. Run `npm ci` and `npm run dev`, then open `http://localhost:3000`. Use `npm run lint`, `npm run typecheck`, and `npm run build` to validate the application. After building, install Playwright Chromium with `npx playwright install chromium` and run `npm test` with Python 3 available.
 
 ## Deploy
 

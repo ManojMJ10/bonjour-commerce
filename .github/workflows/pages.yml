@@ -26,18 +26,7 @@ jobs:
         with:
           node-version: '22'
       - name: Install dependencies
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          else
-            npm install
-          fi
-      - name: Save generated lock file
-        if: hashFiles('package-lock.json') != ''
-        uses: actions/upload-artifact@v6
-        with:
-          name: dependency-lock
-          path: package-lock.json
+        run: npm ci
       - name: Lint
         run: npm run lint
       - name: Type check
