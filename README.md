@@ -1,15 +1,15 @@
 # Bonjour Commerce
 
-A 30-day beginner-to-intermediate French course for visiting shops and selling cards that link to a Google Business Profile review form. The lessons use practice prices and product features. Substitute the terms and features you actually offer.
+French for Business is a 30-day beginner-to-intermediate course for approaching shopkeepers, demonstrating Google review cards, discussing an offer, and following up. Prices and services in the course are practice examples.
 
-[Open the course](https://manojmj10.github.io/bonjour-commerce/#day/1)
+This development branch starts with a working Day 1. See [the development plan](DEVELOPMENT_PLAN.md) for milestones.
 
-The lesson sidebar and study tabs stay in one site. Vocabulary, phrases and sentences are searchable in French and English. Situations pair a speaking prompt with an optional model response. Selecting French text opens playback and flashcard options. Progress and flashcards are stored in the browser.
+## Run or validate
 
-## Publishing
+Install Node.js 22 or newer and npm. Run `npm install` and `npm run dev`, then open `http://localhost:3000`. Use `npm run lint`, `npm run typecheck`, and `npm run build` to validate the application. After building, install Playwright Chromium with `npx playwright install chromium` and run `npm test` with Python 3 available.
 
-The Publish French course workflow builds the static site and pronunciation clips and deploys them to GitHub Pages on pushes to main. It can also be run manually from the Actions tab. Lesson content lives in course.js.
+## Deploy
 
-## Audio credit
+The repository uses GitHub Actions as its Pages publishing source. Push to `main` to run validation and publish the static Next.js export. The workflow supplies the repository path as `NEXT_PUBLIC_BASE_PATH`. For a static host serving at the domain root, leave that environment variable unset and publish the generated `out/` directory.
 
-Course clips are original synthesized prompts rendered with the Piper fr_FR-siwis-medium model. The model was fine-tuned with the [SIWIS French Speech Synthesis Database](https://doi.org/10.7488/ds/1705) by Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner and Alexandros Lazaridis, 2017, University of Edinburgh. The [model card](https://huggingface.co/rhasspy/piper-voices/blob/main/fr/fr_FR/siwis/medium/MODEL_CARD) identifies the source dataset license as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Custom selections without a hosted clip can use device speech synthesis.
+Progress and flashcards are saved in the current browser. Pronunciation uses Web Speech voices installed on the learner’s device.
