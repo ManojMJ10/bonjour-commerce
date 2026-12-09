@@ -9,6 +9,7 @@ export function RecordingPractice() {
   const alive = useRef(true);
   const [phase, setPhase] = useState<"idle" | "requesting" | "recording">("idle");
   const [clip, setClip] = useState("");
+  const [seconds, setSeconds] = useState(0);
   const [error, setError] = useState("");
   const limit = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -23,6 +24,12 @@ export function RecordingPractice() {
       if (objectURL.current) URL.revokeObjectURL(objectURL.current);
     };
   }, []);
+
+  useEffect(() => {
+    if (phase !== "recording") return;
+    const timer = setInterval(() => setSeconds((value) => value + 1), 1000);
+    return () => clearInterval(timer);
+  }, [phase]);
 
   async function record() {
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
@@ -61,6 +68,7 @@ export function RecordingPractice() {
         if (alive.current) setError("The microphone stopped unexpectedly.");
       };
       media.start();
+      setSeconds(0);
       setPhase("recording");
       limit.current = setTimeout(() => { if (media.state === "recording") media.stop(); }, 60_000);
     } catch {
@@ -80,6 +88,7 @@ export function RecordingPractice() {
       : <button className="btn small" type="button" disabled={phase === "requesting"} onClick={record}>
         <Mic size={15} /> {phase === "requesting" ? "Requesting microphone" : clip ? "Record again" : "Start recording"}
       </button>}
+    {phase === "recording" && <p role="status" className="muted text-sm">Recording · {seconds}s</p>}
     {error && <p role="alert" className="muted text-sm">{error}</p>}
     {clip && phase === "idle" && <audio src={clip} aria-label="Your pronunciation recording" controls preload="metadata" />}
   </section>;

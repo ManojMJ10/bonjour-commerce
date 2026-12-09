@@ -49,7 +49,7 @@ export function Dashboard() {
   const speechId = useRef(0);
   const routeRef = useRef(firstRoute);
   const reminderSent = useRef("");
-  const [today, setToday] = useState(() => new Date());
+  const [today, setToday] = useState<Date | null>(null);
 
   function announce(message: string) {
     setNotice(message);
@@ -59,10 +59,15 @@ export function Dashboard() {
 
   useEffect(() => {
     function hydrate() {
-      const current = browserProgress.read();
+      const stored = browserProgress.read();
+      const next = readRoute(stored);
+      const current = next.section === "day" && (next.day !== stored.last || !stored.visited)
+        ? { ...stored, last: next.day, visited: true } : stored;
       progressRef.current = current;
       setProgress(current);
-      const next = readRoute(current);
+      if (current !== stored) {
+        try { browserProgress.write(current); } catch { announce("Your browser could not save your place."); }
+      }
       routeRef.current = next;
       setRoute(next);
       setToday(new Date());
@@ -126,16 +131,17 @@ export function Dashboard() {
       progressRef.current = next;
       try { browserProgress.write(next); } catch { /* The active session remains usable. */ }
     }
-    function saveScroll() {
-      const { section, day } = routeRef.current;
+    function saveScroll({ section, day }: Route, position: number) {
       if (section !== "day") return;
       const current = progressRef.current;
-      persist({ ...current, scroll: { ...current.scroll, [day]: window.scrollY } });
+      persist({ ...current, scroll: { ...current.scroll, [day]: position } });
     }
     function onScroll() {
       onInput();
       clearTimeout(scrollTimer);
-      scrollTimer = setTimeout(saveScroll, 250);
+      const route = routeRef.current;
+      const position = window.scrollY;
+      scrollTimer = setTimeout(() => saveScroll(route, position), 250);
     }
     function track() {
       const time = Date.now();
@@ -160,18 +166,19 @@ export function Dashboard() {
         }
       }
     }
+    const onPageHide = () => saveScroll(routeRef.current, window.scrollY);
     const timer = setInterval(track, 15_000);
     window.addEventListener("pointerdown", onInput);
     window.addEventListener("keydown", onInput);
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("pagehide", saveScroll);
+    window.addEventListener("pagehide", onPageHide);
     return () => {
       clearTimeout(scrollTimer);
       clearInterval(timer);
       window.removeEventListener("pointerdown", onInput);
       window.removeEventListener("keydown", onInput);
       window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("pagehide", saveScroll);
+      window.removeEventListener("pagehide", onPageHide);
     };
   }, []);
 
@@ -244,7 +251,7 @@ export function Dashboard() {
     }), true);
   }
 
-  return <StudyContext.Provider value={{ play, togglePause, playing, study, saved, english: progress.english }}>
+  return <StudyContext.Provider value={{ play, togglePause, playing, study, saved, notice, english: progress.english }}>
     <a className="skip" href="#course-main" onClick={(event) => {
       event.preventDefault();
       document.getElementById("course-main")?.focus();
@@ -290,7 +297,8 @@ export function Dashboard() {
             <span className="top-title">{section === "day" ? "Day " + day + " · " + lesson.title : "Learning dashboard"}</span>
           </div>
           <div className="top-controls">
-            <span className="streak-label" title="Study streak"><Flame size={17} /> {activeStreak(progress, today)} days</span>
+            <span className="header-completion" title="Course completion">{Math.round(progress.complete.length / 30 * 100)}% complete</span>
+            <span className="streak-label" title="Study streak"><Flame size={17} /> {today ? activeStreak(progress, today) : 0} days</span>
             <a className="icon-btn" href={"#search/" + day} title="Search the course" aria-label="Search the course"><Search size={18} /></a>
             <button type="button" className="icon-btn" onClick={() => update((previous) => ({
               ...previous, theme: previous.theme === "light" ? "dark" : "light",
@@ -308,8 +316,8 @@ export function Dashboard() {
               aria-current={id === section ? "page" : undefined}><Icon size={17} />{label}</a>)}
           </nav>
           <div className="content" key={routeKey}>
-            {section === "dashboard" && <Overview progress={progress} />}
-            {section === "progress" && <ProgressPage progress={progress} />}
+            {section === "dashboard" && <Overview progress={progress} now={today} />}
+            {section === "progress" && <ProgressPage progress={progress} now={today} />}
             {section === "grammar" && <GrammarLibrary day={day} change={(number) => go("grammar", number)} />}
             {section === "demo" && <ProductDemo />}
             {section === "search" && <SearchPage />}

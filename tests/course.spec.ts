@@ -200,6 +200,7 @@ test("Study checklist, listening practice, CSV download, and microphone playback
   await expect(dialog.locator(".phonetic")).toHaveText(/\/.+\//);
   await dialog.getByRole("button", { name: "Start recording" }).click();
   await expect(dialog.getByRole("button", { name: "Stop recording" })).toBeVisible();
+  await expect(dialog.getByText("Recording · 1s", { exact: true })).toBeVisible();
   await dialog.getByRole("button", { name: "Stop recording" }).click();
   await expect(dialog.locator("audio")).toHaveAttribute("src", /^blob:/);
   await dialog.getByRole("button", { name: "Close dialog" }).click();

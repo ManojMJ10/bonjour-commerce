@@ -61,7 +61,7 @@ export const browserProgress: ProgressStore = {
         size: parsed.size === "large" ? "large" : "standard",
         english: parsed.english !== false,
         name: typeof parsed.name === "string" ? parsed.name.slice(0, 60) : "",
-        visited: Boolean(parsed.visited || Object.hasOwn(parsed, "last")),
+        visited: typeof parsed.visited === "boolean" ? parsed.visited : Object.hasOwn(parsed, "last"),
         reminder: typeof parsed.reminder === "string" && /^\d{2}:\d{2}$/u.test(parsed.reminder) ? parsed.reminder : "",
         checklist: Object.fromEntries(Object.entries(parsed.checklist ?? {}).flatMap(([day, list]) => {
           return /^\d{1,2}$/u.test(day) && Array.isArray(list) && list.every((part) => typeof part === "string")

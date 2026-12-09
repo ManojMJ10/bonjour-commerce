@@ -11,6 +11,7 @@ type StudyActions = {
   play: (text: string, speed: Speed, repeat?: number) => void;
   togglePause: () => void;
   english: boolean;
+  notice: string;
   playing: { text: string; speed: Speed; paused: boolean } | null;
   study: (item: Expression) => void;
   saved: (text: string) => boolean;
@@ -67,6 +68,7 @@ export function ExpressionRow({ item, day, showEnglish, phonetic = false }: {
 
 export function Modal({ title, children, close }: { title: string; children: ReactNode; close: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const notice = useContext(StudyContext)?.notice;
   useEffect(() => {
     const dialog = ref.current;
     const previousFocus = document.activeElement;
@@ -86,6 +88,7 @@ export function Modal({ title, children, close }: { title: string; children: Rea
         <button type="button" className="icon-btn" onClick={close} aria-label="Close dialog"><X size={20} /></button>
       </header>
       {children}
+      {notice && <p className="dialog-notice" role="status">{notice}</p>}
     </div>
   </dialog>;
 }

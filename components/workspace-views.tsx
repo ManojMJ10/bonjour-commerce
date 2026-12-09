@@ -8,21 +8,20 @@ import { DaySelect, Panel, Quiz, ViewHeading } from "./activities";
 import { ExpressionRow } from "./study";
 import grammar from "@/content/grammar-reference.json";
 
-export function Overview({ progress }: { progress: Progress }) {
-  const [now] = useState(() => new Date());
+export function Overview({ progress, now }: { progress: Progress; now: Date | null }) {
   const current = lessons[progress.last - 1];
   const percent = Math.round(progress.complete.length / lessons.length * 100);
   const words = progress.recalled.filter((key) => interpretations.get(key)?.type === "V").length;
   const sentences = Object.entries(progress.deck).filter(([key, card]) =>
     interpretations.get(key)?.type === "S" && card.streak >= 2).length;
-  const due = Object.values(progress.deck).filter((card) => card.due <= now.getTime()).length;
+  const due = Object.values(progress.deck).filter((card) => card.due <= (now?.getTime() ?? 0)).length;
   const scored = Object.values(progress.best);
   const average = scored.length ? Math.round(scored.reduce((sum, score) => sum + score, 0) / scored.length) + "%" : "—";
   const stats = [
     { label: "Course complete", value: percent + "%", icon: Target },
     { label: "Vocabulary recalled", value: words, icon: BookOpen },
     { label: "Sentences recalled twice", value: sentences, icon: MessageCircle },
-    { label: "Day streak", value: activeStreak(progress, now), icon: Flame },
+    { label: "Day streak", value: now ? activeStreak(progress, now) : 0, icon: Flame },
     { label: "Average best score", value: average, icon: ClipboardCheck },
     { label: "Flashcards due", value: due, icon: Layers3 },
   ];
@@ -74,13 +73,13 @@ export function Overview({ progress }: { progress: Progress }) {
   </>;
 }
 
-export function ProgressSummary({ progress, now }: { progress: Progress; now: Date }) {
-  const study = Array.from({ length: 7 }, (_, index) => {
+export function ProgressSummary({ progress, now }: { progress: Progress; now: Date | null }) {
+  const study = now ? Array.from({ length: 7 }, (_, index) => {
     const date = new Date(now);
     date.setDate(now.getDate() - 6 + index);
     const minutes = Math.round((progress.activity[dateKey(date)] ?? 0) / 60);
     return { day: date.toLocaleDateString("en", { weekday: "short" }), minutes };
-  });
+  }) : [];
   const max = Math.max(10, ...study.map((entry) => entry.minutes));
   return <Panel title="Study this week" icon={<Clock3 size={19} />}>
     <p className="panel-intro">{study.reduce((sum, entry) => sum + entry.minutes, 0)} active minutes in the past seven days</p>
@@ -93,8 +92,7 @@ export function ProgressSummary({ progress, now }: { progress: Progress; now: Da
   </Panel>;
 }
 
-export function ProgressPage({ progress }: { progress: Progress }) {
-  const [now] = useState(() => new Date());
+export function ProgressPage({ progress, now }: { progress: Progress; now: Date | null }) {
   return <>
     <ViewHeading title="Progress" text="Track your minutes, completed lessons, and quiz results." />
     <div className="overview-grid">
