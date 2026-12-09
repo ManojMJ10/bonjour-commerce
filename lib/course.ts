@@ -1,10 +1,16 @@
-import material from "@/content/lessons.json";
+import week1 from "@/content/week-1.json";
+import week2 from "@/content/week-2.json";
+import week3 from "@/content/week-3.json";
+import week4 from "@/content/week-4.json";
 
 export type Category = "V" | "P" | "S" | "R";
 export type Expression = { fr: string; en: string };
 export type Item = Expression & { id: string; type: Category; role?: string };
 export type Lesson = {
   title: string;
+  setting: string;
+  personality: string;
+  minutes: number;
   goal: string;
   coach: string;
   items: Item[];
@@ -12,15 +18,15 @@ export type Lesson = {
   quiz: { prompt: string; options: Expression[]; correct: number; explanation: string };
 };
 
-export const lessons = material as Lesson[];
+export const lessons = [...week1, ...week2, ...week3, ...week4] as Lesson[];
 export const allItems = lessons.flatMap((lesson, index) =>
   lesson.items.map((item) => ({ ...item, day: index + 1 })),
 );
 export const groups = [
-  { title: "The first visit", first: 1, last: 7 },
-  { title: "The demonstration", first: 8, last: 14 },
-  { title: "The offer", first: 15, last: 21 },
-  { title: "Closing & follow-up", first: 22, last: 30 },
+  { title: "French foundations", first: 1, last: 7 },
+  { title: "Product presentation", first: 8, last: 14 },
+  { title: "Sales conversations", first: 15, last: 21 },
+  { title: "Negotiation & closing", first: 22, last: 30 },
 ];
 export const normalize = (value: string) =>
   value.normalize("NFD").replace(/\p{Diacritic}/gu, "").replace(/[’‘]/g, "'").toLowerCase().trim();

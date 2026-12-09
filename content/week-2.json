@@ -1,0 +1,1885 @@
+[
+  {
+    "title": "Introducing Google Review cards",
+    "goal": "Explain what the card does in plain French.",
+    "setting": "Restaurant",
+    "personality": "Curious",
+    "coach": "Practice the useful pattern “this card lets your customers…”. Point to a sample card as you speak.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "8-1",
+        "type": "V",
+        "fr": "une carte d’avis",
+        "en": "a review card"
+      },
+      {
+        "id": "8-2",
+        "type": "V",
+        "fr": "un support physique",
+        "en": "a physical display"
+      },
+      {
+        "id": "8-3",
+        "type": "V",
+        "fr": "un formulaire d’avis",
+        "en": "a review form"
+      },
+      {
+        "id": "8-4",
+        "type": "V",
+        "fr": "un accès direct",
+        "en": "direct access"
+      },
+      {
+        "id": "8-5",
+        "type": "V",
+        "fr": "une fiche d’établissement",
+        "en": "a business profile"
+      },
+      {
+        "id": "8-6",
+        "type": "V",
+        "fr": "un client",
+        "en": "a customer"
+      },
+      {
+        "id": "8-7",
+        "type": "V",
+        "fr": "une cliente",
+        "en": "a customer"
+      },
+      {
+        "id": "8-8",
+        "type": "V",
+        "fr": "laisser un avis",
+        "en": "to leave a review"
+      },
+      {
+        "id": "8-9",
+        "type": "V",
+        "fr": "le formulaire",
+        "en": "the form"
+      },
+      {
+        "id": "8-10",
+        "type": "V",
+        "fr": "un avis Google",
+        "en": "a Google review"
+      },
+      {
+        "id": "8-11",
+        "type": "V",
+        "fr": "le magasin",
+        "en": "the shop"
+      },
+      {
+        "id": "8-12",
+        "type": "V",
+        "fr": "un lien",
+        "en": "a link"
+      },
+      {
+        "id": "8-13",
+        "type": "V",
+        "fr": "une étape",
+        "en": "a step"
+      },
+      {
+        "id": "8-14",
+        "type": "V",
+        "fr": "le nom du magasin",
+        "en": "the shop’s name"
+      },
+      {
+        "id": "8-15",
+        "type": "V",
+        "fr": "sans chercher",
+        "en": "without searching"
+      },
+      {
+        "id": "8-16",
+        "type": "V",
+        "fr": "le comptoir",
+        "en": "the counter"
+      },
+      {
+        "id": "8-17",
+        "type": "V",
+        "fr": "près de la caisse",
+        "en": "near the checkout"
+      },
+      {
+        "id": "8-18",
+        "type": "P",
+        "fr": "Voici la carte.",
+        "en": "Here’s the card."
+      },
+      {
+        "id": "8-19",
+        "type": "P",
+        "fr": "Un avis sur Google.",
+        "en": "A review on Google."
+      },
+      {
+        "id": "8-20",
+        "type": "P",
+        "fr": "En quelques secondes.",
+        "en": "In a few seconds."
+      },
+      {
+        "id": "8-21",
+        "type": "P",
+        "fr": "Un accès direct.",
+        "en": "Direct access."
+      },
+      {
+        "id": "8-22",
+        "type": "P",
+        "fr": "À portée de main.",
+        "en": "Within reach."
+      },
+      {
+        "id": "8-23",
+        "type": "S",
+        "fr": "Cette carte est conçue pour votre comptoir.",
+        "en": "This card is designed for your counter."
+      },
+      {
+        "id": "8-24",
+        "type": "S",
+        "fr": "Chaque carte ouvre le formulaire de votre établissement.",
+        "en": "Each card opens your business’s review form."
+      },
+      {
+        "id": "8-25",
+        "type": "S",
+        "fr": "Les clients utilisent leur propre téléphone.",
+        "en": "Customers use their own phone."
+      },
+      {
+        "id": "8-26",
+        "type": "S",
+        "fr": "Cette carte permet à vos clients de laisser un avis sur Google.",
+        "en": "This card lets your customers leave a review on Google."
+      },
+      {
+        "id": "8-27",
+        "type": "S",
+        "fr": "Elle ouvre le formulaire d’avis de votre établissement.",
+        "en": "It opens the review form for your business."
+      },
+      {
+        "id": "8-28",
+        "type": "S",
+        "fr": "Le client accède directement au formulaire d’avis.",
+        "en": "The customer goes straight to the review form."
+      },
+      {
+        "id": "8-29",
+        "type": "S",
+        "fr": "Il n’a pas besoin de chercher le nom du magasin.",
+        "en": "They don’t need to search for the shop’s name."
+      },
+      {
+        "id": "8-30",
+        "type": "S",
+        "fr": "Vous pourriez poser la carte près de la caisse.",
+        "en": "You could put the card near the checkout."
+      },
+      {
+        "id": "8-31",
+        "type": "S",
+        "fr": "Appuyez sur le lien qui s’affiche à l’écran.",
+        "en": "Tap the link that appears on the screen."
+      },
+      {
+        "id": "8-32",
+        "type": "S",
+        "fr": "Scannez le code avec votre téléphone.",
+        "en": "Scan the code with your phone."
+      },
+      {
+        "id": "8-33",
+        "type": "S",
+        "fr": "Elle permet à vos clients de laisser un avis sur Google.",
+        "en": "It lets your customers leave a review on Google."
+      },
+      {
+        "id": "8-34",
+        "type": "R",
+        "fr": "À quoi sert cette carte ?",
+        "en": "What is this card for?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "8-35",
+        "type": "R",
+        "fr": "Elle permet à vos clients de laisser un avis sur Google.",
+        "en": "It lets your customers leave a review on Google.",
+        "role": "You"
+      },
+      {
+        "id": "8-36",
+        "type": "R",
+        "fr": "Pour mon magasin ?",
+        "en": "For my shop?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "8-37",
+        "type": "R",
+        "fr": "Oui, la carte renvoie vers votre fiche Google.",
+        "en": "Yes, the card links to your Google Business Profile.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Explaining what something enables",
+      "notes": "The first example introduces the person who benefits, then uses a second preposition before the infinitive to state the action. The feminine demonstrative agrees with the noun for card.",
+      "examples": [
+        {
+          "fr": "Cette carte permet à vos clients de laisser un avis.",
+          "en": "This card lets your customers leave a review."
+        },
+        {
+          "fr": "Cette carte permet d’ouvrir le formulaire.",
+          "en": "This card makes it possible to open the form."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The owner asks what customers can do with the card. Explain its purpose.",
+      "options": [
+        {
+          "fr": "Elle se place près de la caisse.",
+          "en": "It goes near the till."
+        },
+        {
+          "fr": "Elle permet à vos clients de laisser un avis sur Google.",
+          "en": "It lets your customers leave a review on Google."
+        },
+        {
+          "fr": "Elle sera prête la semaine prochaine.",
+          "en": "It will be ready next week."
+        }
+      ],
+      "correct": 1,
+      "explanation": "Describe what the customer can do before discussing placement or delivery."
+    }
+  },
+  {
+    "title": "Explaining NFC technology",
+    "goal": "Explain the tap interaction and a QR fallback if your card has both.",
+    "setting": "Gym",
+    "personality": "Technically inexperienced",
+    "coach": "Say the NFC letters separately in French. Point to the back of a phone. Use QR as a fallback if your card includes both features.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "9-1",
+        "type": "V",
+        "fr": "une puce NFC",
+        "en": "an NFC chip"
+      },
+      {
+        "id": "9-2",
+        "type": "V",
+        "fr": "le sans-contact",
+        "en": "contactless technology"
+      },
+      {
+        "id": "9-3",
+        "type": "V",
+        "fr": "un dos de téléphone",
+        "en": "the back of a phone"
+      },
+      {
+        "id": "9-4",
+        "type": "V",
+        "fr": "un lecteur NFC",
+        "en": "an NFC reader"
+      },
+      {
+        "id": "9-5",
+        "type": "V",
+        "fr": "le NFC",
+        "en": "NFC"
+      },
+      {
+        "id": "9-6",
+        "type": "V",
+        "fr": "un téléphone compatible",
+        "en": "a compatible phone"
+      },
+      {
+        "id": "9-7",
+        "type": "V",
+        "fr": "une notification",
+        "en": "a notification"
+      },
+      {
+        "id": "9-8",
+        "type": "V",
+        "fr": "approcher",
+        "en": "to bring close"
+      },
+      {
+        "id": "9-9",
+        "type": "V",
+        "fr": "activer le NFC",
+        "en": "to turn on NFC"
+      },
+      {
+        "id": "9-10",
+        "type": "V",
+        "fr": "une puce sans contact",
+        "en": "a contactless chip"
+      },
+      {
+        "id": "9-11",
+        "type": "V",
+        "fr": "l’appareil photo",
+        "en": "the camera"
+      },
+      {
+        "id": "9-12",
+        "type": "V",
+        "fr": "scanner",
+        "en": "to scan"
+      },
+      {
+        "id": "9-13",
+        "type": "V",
+        "fr": "l’écran",
+        "en": "the screen"
+      },
+      {
+        "id": "9-14",
+        "type": "V",
+        "fr": "un smartphone",
+        "en": "a smartphone"
+      },
+      {
+        "id": "9-15",
+        "type": "V",
+        "fr": "ouvrir le lien",
+        "en": "to open the link"
+      },
+      {
+        "id": "9-16",
+        "type": "V",
+        "fr": "la connexion Internet",
+        "en": "the internet connection"
+      },
+      {
+        "id": "9-17",
+        "type": "V",
+        "fr": "le réseau",
+        "en": "the network or signal"
+      },
+      {
+        "id": "9-18",
+        "type": "P",
+        "fr": "Sans contact.",
+        "en": "Contactless."
+      },
+      {
+        "id": "9-19",
+        "type": "P",
+        "fr": "Juste ici.",
+        "en": "Right here."
+      },
+      {
+        "id": "9-20",
+        "type": "P",
+        "fr": "Comme ceci.",
+        "en": "Like this."
+      },
+      {
+        "id": "9-21",
+        "type": "P",
+        "fr": "Vous voyez le lien ?",
+        "en": "Can you see the link?"
+      },
+      {
+        "id": "9-22",
+        "type": "P",
+        "fr": "On vérifie ensemble ?",
+        "en": "Shall we check together?"
+      },
+      {
+        "id": "9-23",
+        "type": "S",
+        "fr": "Déverrouillez votre téléphone avant d’essayer.",
+        "en": "Unlock your phone before you try."
+      },
+      {
+        "id": "9-24",
+        "type": "S",
+        "fr": "La puce se trouve à l’intérieur de la carte.",
+        "en": "The chip is inside the card."
+      },
+      {
+        "id": "9-25",
+        "type": "S",
+        "fr": "La notification peut apparaître en haut de l’écran.",
+        "en": "The notification may appear at the top of the screen."
+      },
+      {
+        "id": "9-26",
+        "type": "S",
+        "fr": "Approchez le dos du téléphone de la carte.",
+        "en": "Bring the back of the phone close to the card."
+      },
+      {
+        "id": "9-27",
+        "type": "S",
+        "fr": "Si le NFC ne réagit pas, essayez le code QR.",
+        "en": "If NFC doesn’t respond, try the QR code."
+      },
+      {
+        "id": "9-28",
+        "type": "S",
+        "fr": "Appuyez sur le lien qui s’affiche à l’écran.",
+        "en": "Tap the link that appears on the screen."
+      },
+      {
+        "id": "9-29",
+        "type": "S",
+        "fr": "Scannez le code avec votre téléphone.",
+        "en": "Scan the code with your phone."
+      },
+      {
+        "id": "9-30",
+        "type": "S",
+        "fr": "On peut vérifier si le lien ouvre la fiche du bon établissement.",
+        "en": "We can check whether the link opens the correct business profile."
+      },
+      {
+        "id": "9-31",
+        "type": "S",
+        "fr": "Si le code ne s’affiche pas bien, je peux vous montrer le lien directement.",
+        "en": "If the code doesn’t display well, I can show you the link directly."
+      },
+      {
+        "id": "9-32",
+        "type": "S",
+        "fr": "Le client doit être connecté à un compte Google pour laisser un avis.",
+        "en": "The customer must be signed in to a Google Account to leave a review."
+      },
+      {
+        "id": "9-33",
+        "type": "S",
+        "fr": "Il peut choisir une note, écrire un commentaire et publier son avis.",
+        "en": "They can choose a rating, write a comment and post their review."
+      },
+      {
+        "id": "9-34",
+        "type": "R",
+        "fr": "Je dois scanner quelque chose ?",
+        "en": "Do I have to scan anything?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "9-35",
+        "type": "R",
+        "fr": "Avec un téléphone compatible, vous pouvez essayer le NFC.",
+        "en": "With a compatible phone, you can try NFC.",
+        "role": "You"
+      },
+      {
+        "id": "9-36",
+        "type": "R",
+        "fr": "Je ne vois rien sur mon écran.",
+        "en": "I don’t see anything on my screen.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "9-37",
+        "type": "R",
+        "fr": "Dans ce cas, essayez le code QR.",
+        "en": "In that case, try the QR code.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Giving a fallback with if",
+      "notes": "Use the present tense in a real condition. An imperative in the result clause gives a clear next action when the condition applies.",
+      "examples": [
+        {
+          "fr": "Si le NFC ne réagit pas, essayez le code QR.",
+          "en": "If NFC doesn’t respond, try the QR code."
+        },
+        {
+          "fr": "Si le lien apparaît, appuyez dessus.",
+          "en": "If the link appears, tap it."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "Nothing appears after the NFC tap. Both NFC and QR are available.",
+      "options": [
+        {
+          "fr": "Dans ce cas, essayez le code QR.",
+          "en": "In that case, try the QR code."
+        },
+        {
+          "fr": "Appuyez sur le lien qui vient de s’afficher.",
+          "en": "Tap the link that just appeared."
+        },
+        {
+          "fr": "Lisez le nom de l’établissement à l’écran.",
+          "en": "Read the business name on the screen."
+        }
+      ],
+      "correct": 0,
+      "explanation": "Offer the QR method so the shopkeeper can continue the demo."
+    }
+  },
+  {
+    "title": "Explaining QR code functionality",
+    "goal": "Guide the shopkeeper through scanning a QR code.",
+    "setting": "Hotel reception",
+    "personality": "Curious",
+    "coach": "Use the polite command forms when giving steps. Point to a real QR code and narrate the scan from start to finish.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "10-1",
+        "type": "V",
+        "fr": "un appareil photo",
+        "en": "a camera"
+      },
+      {
+        "id": "10-2",
+        "type": "V",
+        "fr": "un cadre",
+        "en": "a frame"
+      },
+      {
+        "id": "10-3",
+        "type": "V",
+        "fr": "un écran",
+        "en": "a screen"
+      },
+      {
+        "id": "10-4",
+        "type": "V",
+        "fr": "une icône",
+        "en": "an icon"
+      },
+      {
+        "id": "10-5",
+        "type": "V",
+        "fr": "une mise au point",
+        "en": "focus"
+      },
+      {
+        "id": "10-6",
+        "type": "V",
+        "fr": "un code QR",
+        "en": "a QR code"
+      },
+      {
+        "id": "10-7",
+        "type": "V",
+        "fr": "l’appareil photo",
+        "en": "the camera"
+      },
+      {
+        "id": "10-8",
+        "type": "V",
+        "fr": "scanner",
+        "en": "to scan"
+      },
+      {
+        "id": "10-9",
+        "type": "V",
+        "fr": "l’écran",
+        "en": "the screen"
+      },
+      {
+        "id": "10-10",
+        "type": "V",
+        "fr": "un smartphone",
+        "en": "a smartphone"
+      },
+      {
+        "id": "10-11",
+        "type": "V",
+        "fr": "ouvrir le lien",
+        "en": "to open the link"
+      },
+      {
+        "id": "10-12",
+        "type": "V",
+        "fr": "le NFC",
+        "en": "NFC"
+      },
+      {
+        "id": "10-13",
+        "type": "V",
+        "fr": "approcher",
+        "en": "to bring close"
+      },
+      {
+        "id": "10-14",
+        "type": "V",
+        "fr": "activer le NFC",
+        "en": "to turn on NFC"
+      },
+      {
+        "id": "10-15",
+        "type": "V",
+        "fr": "une puce sans contact",
+        "en": "a contactless chip"
+      },
+      {
+        "id": "10-16",
+        "type": "V",
+        "fr": "se connecter",
+        "en": "to sign in"
+      },
+      {
+        "id": "10-17",
+        "type": "V",
+        "fr": "publier",
+        "en": "to post or publish"
+      },
+      {
+        "id": "10-18",
+        "type": "P",
+        "fr": "Comme ceci.",
+        "en": "Like this."
+      },
+      {
+        "id": "10-19",
+        "type": "P",
+        "fr": "Vous voyez le lien ?",
+        "en": "Can you see the link?"
+      },
+      {
+        "id": "10-20",
+        "type": "P",
+        "fr": "Sans contact.",
+        "en": "Contactless."
+      },
+      {
+        "id": "10-21",
+        "type": "P",
+        "fr": "Juste ici.",
+        "en": "Right here."
+      },
+      {
+        "id": "10-22",
+        "type": "P",
+        "fr": "Une fois sur la page.",
+        "en": "Once on the page."
+      },
+      {
+        "id": "10-23",
+        "type": "S",
+        "fr": "Gardez le code dans le cadre de l’appareil photo.",
+        "en": "Keep the code in the camera frame."
+      },
+      {
+        "id": "10-24",
+        "type": "S",
+        "fr": "Attendez que le lien apparaisse.",
+        "en": "Wait for the link to appear."
+      },
+      {
+        "id": "10-25",
+        "type": "S",
+        "fr": "Si le code est flou, reculez légèrement le téléphone.",
+        "en": "If the code is blurry, move the phone back slightly."
+      },
+      {
+        "id": "10-26",
+        "type": "S",
+        "fr": "Appuyez sur le lien qui s’affiche à l’écran.",
+        "en": "Tap the link that appears on the screen."
+      },
+      {
+        "id": "10-27",
+        "type": "S",
+        "fr": "Scannez le code avec votre téléphone.",
+        "en": "Scan the code with your phone."
+      },
+      {
+        "id": "10-28",
+        "type": "S",
+        "fr": "Approchez le dos du téléphone de la carte.",
+        "en": "Bring the back of the phone close to the card."
+      },
+      {
+        "id": "10-29",
+        "type": "S",
+        "fr": "Si le NFC ne réagit pas, essayez le code QR.",
+        "en": "If NFC doesn’t respond, try the QR code."
+      },
+      {
+        "id": "10-30",
+        "type": "S",
+        "fr": "Le client doit être connecté à un compte Google pour laisser un avis.",
+        "en": "The customer must be signed in to a Google Account to leave a review."
+      },
+      {
+        "id": "10-31",
+        "type": "S",
+        "fr": "Il peut choisir une note, écrire un commentaire et publier son avis.",
+        "en": "They can choose a rating, write a comment and post their review."
+      },
+      {
+        "id": "10-32",
+        "type": "S",
+        "fr": "On peut vérifier si le lien ouvre la fiche du bon établissement.",
+        "en": "We can check whether the link opens the correct business profile."
+      },
+      {
+        "id": "10-33",
+        "type": "S",
+        "fr": "Si le code ne s’affiche pas bien, je peux vous montrer le lien directement.",
+        "en": "If the code doesn’t display well, I can show you the link directly."
+      },
+      {
+        "id": "10-34",
+        "type": "R",
+        "fr": "Comment je scanne le code ?",
+        "en": "How do I scan the code?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "10-35",
+        "type": "R",
+        "fr": "Ouvrez l’appareil photo et pointez-le vers le code QR.",
+        "en": "Open the camera and point it at the QR code.",
+        "role": "You"
+      },
+      {
+        "id": "10-36",
+        "type": "R",
+        "fr": "Je vois un lien.",
+        "en": "I see a link.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "10-37",
+        "type": "R",
+        "fr": "Appuyez dessus pour ouvrir le formulaire d’avis.",
+        "en": "Tap it to open the review form.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Giving instructions with the imperative",
+      "notes": "For instructions addressed politely to one person or to a group, use the formal command form without the subject. Attach a direct object pronoun to the affirmative command with a hyphen.",
+      "examples": [
+        {
+          "fr": "Ouvrez l’appareil photo.",
+          "en": "Open the camera."
+        },
+        {
+          "fr": "Pointez-le vers le code QR.",
+          "en": "Point it at the QR code."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The camera is open and a link has appeared. Give the next instruction.",
+      "options": [
+        {
+          "fr": "Ouvrez l’appareil photo.",
+          "en": "Open the camera."
+        },
+        {
+          "fr": "Appuyez sur le lien qui s’affiche à l’écran.",
+          "en": "Tap the link displayed on the screen."
+        },
+        {
+          "fr": "Approchez le dos du téléphone de la carte.",
+          "en": "Bring the back of the phone close to the card."
+        }
+      ],
+      "correct": 1,
+      "explanation": "The link is already visible. The next step is to tap it."
+    }
+  },
+  {
+    "title": "Explaining how customers leave reviews",
+    "goal": "Explain what happens after the link opens.",
+    "setting": "Hair salon",
+    "personality": "Technically inexperienced",
+    "coach": "Speak the steps in order. Know the difference between the customer signing in and the shop owner sharing a review link.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "11-1",
+        "type": "V",
+        "fr": "un mot de passe",
+        "en": "a password"
+      },
+      {
+        "id": "11-2",
+        "type": "V",
+        "fr": "une publication",
+        "en": "a post"
+      },
+      {
+        "id": "11-3",
+        "type": "V",
+        "fr": "un compte Google",
+        "en": "a Google account"
+      },
+      {
+        "id": "11-4",
+        "type": "V",
+        "fr": "se connecter",
+        "en": "to sign in"
+      },
+      {
+        "id": "11-5",
+        "type": "V",
+        "fr": "une note",
+        "en": "a rating"
+      },
+      {
+        "id": "11-6",
+        "type": "V",
+        "fr": "publier",
+        "en": "to post or publish"
+      },
+      {
+        "id": "11-7",
+        "type": "V",
+        "fr": "une étoile",
+        "en": "a star"
+      },
+      {
+        "id": "11-8",
+        "type": "V",
+        "fr": "un commentaire",
+        "en": "a comment"
+      },
+      {
+        "id": "11-9",
+        "type": "V",
+        "fr": "une expérience réelle",
+        "en": "a genuine experience"
+      },
+      {
+        "id": "11-10",
+        "type": "V",
+        "fr": "une récompense",
+        "en": "a reward"
+      },
+      {
+        "id": "11-11",
+        "type": "V",
+        "fr": "une remise",
+        "en": "a discount"
+      },
+      {
+        "id": "11-12",
+        "type": "V",
+        "fr": "le comptoir",
+        "en": "the counter"
+      },
+      {
+        "id": "11-13",
+        "type": "V",
+        "fr": "près de la caisse",
+        "en": "near the checkout"
+      },
+      {
+        "id": "11-14",
+        "type": "V",
+        "fr": "au moment de payer",
+        "en": "at the time of payment"
+      },
+      {
+        "id": "11-15",
+        "type": "V",
+        "fr": "bien visible",
+        "en": "clearly visible"
+      },
+      {
+        "id": "11-16",
+        "type": "V",
+        "fr": "le parcours client",
+        "en": "the customer journey"
+      },
+      {
+        "id": "11-17",
+        "type": "V",
+        "fr": "l’étape suivante",
+        "en": "the next step"
+      },
+      {
+        "id": "11-18",
+        "type": "P",
+        "fr": "Une fois sur la page.",
+        "en": "Once on the page."
+      },
+      {
+        "id": "11-19",
+        "type": "P",
+        "fr": "S’il le souhaite.",
+        "en": "If they wish."
+      },
+      {
+        "id": "11-20",
+        "type": "P",
+        "fr": "Sans récompense.",
+        "en": "Without a reward."
+      },
+      {
+        "id": "11-21",
+        "type": "P",
+        "fr": "Tous les retours sont utiles.",
+        "en": "All feedback is useful."
+      },
+      {
+        "id": "11-22",
+        "type": "P",
+        "fr": "À portée de main.",
+        "en": "Within reach."
+      },
+      {
+        "id": "11-23",
+        "type": "S",
+        "fr": "Connectez-vous avec votre propre compte.",
+        "en": "Sign in with your own account."
+      },
+      {
+        "id": "11-24",
+        "type": "S",
+        "fr": "Vous pouvez décrire votre expérience avec vos propres mots.",
+        "en": "You can describe your experience in your own words."
+      },
+      {
+        "id": "11-25",
+        "type": "S",
+        "fr": "Pendant l’essai, arrêtons-nous avant de publier.",
+        "en": "During the demo, let’s stop before posting."
+      },
+      {
+        "id": "11-26",
+        "type": "S",
+        "fr": "Le client doit être connecté à un compte Google pour laisser un avis.",
+        "en": "The customer must be signed in to a Google Account to leave a review."
+      },
+      {
+        "id": "11-27",
+        "type": "S",
+        "fr": "Il peut choisir une note, écrire un commentaire et publier son avis.",
+        "en": "They can choose a rating, write a comment and post their review."
+      },
+      {
+        "id": "11-28",
+        "type": "S",
+        "fr": "Vous pouvez inviter vos clients à laisser un avis sincère.",
+        "en": "You can invite your customers to leave an honest review."
+      },
+      {
+        "id": "11-29",
+        "type": "S",
+        "fr": "Demandez un retour sur leur expérience, sans proposer de remise.",
+        "en": "Ask for feedback on their experience without offering a discount."
+      },
+      {
+        "id": "11-30",
+        "type": "S",
+        "fr": "Vous pourriez poser la carte près de la caisse.",
+        "en": "You could put the card near the checkout."
+      },
+      {
+        "id": "11-31",
+        "type": "S",
+        "fr": "Je vous montre le parcours du client jusqu’au formulaire.",
+        "en": "I’ll show you what the customer does to reach the form."
+      },
+      {
+        "id": "11-32",
+        "type": "S",
+        "fr": "Vérifions le nom de votre établissement avant de terminer.",
+        "en": "Let’s check your business name before we finish."
+      },
+      {
+        "id": "11-33",
+        "type": "S",
+        "fr": "Et après, le client fait quoi ?",
+        "en": "And what does the customer do next?"
+      },
+      {
+        "id": "11-34",
+        "type": "R",
+        "fr": "Et après, le client fait quoi ?",
+        "en": "And what does the customer do next?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "11-35",
+        "type": "R",
+        "fr": "Il peut choisir une note et écrire un commentaire.",
+        "en": "They can choose a rating and write a comment.",
+        "role": "You"
+      },
+      {
+        "id": "11-36",
+        "type": "R",
+        "fr": "Il lui faut un compte ?",
+        "en": "Do they need an account?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "11-37",
+        "type": "R",
+        "fr": "Oui, il doit être connecté à un compte Google pour publier son avis.",
+        "en": "Yes, they must be signed in to a Google Account to post their review.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Distinguishing requirements from options",
+      "notes": "Use the modal for obligation to describe a required step and the modal for possibility to describe a choice. Both take a following infinitive. Keep the two ideas distinct when explaining the review process.",
+      "examples": [
+        {
+          "fr": "Le client doit être connecté à un compte Google.",
+          "en": "The customer must be signed in to a Google account."
+        },
+        {
+          "fr": "Il peut écrire un commentaire.",
+          "en": "He can write a comment."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The shopkeeper asks whether a Google account is required to publish a review.",
+      "options": [
+        {
+          "fr": "Le client peut choisir une note.",
+          "en": "The customer can choose a rating."
+        },
+        {
+          "fr": "Vous pouvez partager le code QR.",
+          "en": "You can share the QR code."
+        },
+        {
+          "fr": "Oui, le client doit être connecté à un compte Google pour publier son avis.",
+          "en": "Yes, the customer must be signed in to a Google account to publish a review."
+        }
+      ],
+      "correct": 2,
+      "explanation": "Use the modal for obligation to explain the sign-in requirement."
+    }
+  },
+  {
+    "title": "Explaining business benefits",
+    "goal": "Explain how easier access can help customers share useful feedback.",
+    "setting": "Neighborhood bakery",
+    "personality": "Skeptical",
+    "coach": "Explain how the card saves a step. Pause before mentioning that each customer decides whether to leave a review.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "12-1",
+        "type": "V",
+        "fr": "un gain de temps",
+        "en": "time saved"
+      },
+      {
+        "id": "12-2",
+        "type": "V",
+        "fr": "un point d’accès",
+        "en": "an access point"
+      },
+      {
+        "id": "12-3",
+        "type": "V",
+        "fr": "une recherche",
+        "en": "a search"
+      },
+      {
+        "id": "12-4",
+        "type": "V",
+        "fr": "un retour client",
+        "en": "customer feedback"
+      },
+      {
+        "id": "12-5",
+        "type": "V",
+        "fr": "un parcours simple",
+        "en": "a simple process"
+      },
+      {
+        "id": "12-6",
+        "type": "V",
+        "fr": "un lien",
+        "en": "a link"
+      },
+      {
+        "id": "12-7",
+        "type": "V",
+        "fr": "le nom du magasin",
+        "en": "the shop’s name"
+      },
+      {
+        "id": "12-8",
+        "type": "V",
+        "fr": "sans chercher",
+        "en": "without searching"
+      },
+      {
+        "id": "12-9",
+        "type": "V",
+        "fr": "le comptoir",
+        "en": "the counter"
+      },
+      {
+        "id": "12-10",
+        "type": "V",
+        "fr": "près de la caisse",
+        "en": "near the checkout"
+      },
+      {
+        "id": "12-11",
+        "type": "V",
+        "fr": "au moment de payer",
+        "en": "at the time of payment"
+      },
+      {
+        "id": "12-12",
+        "type": "V",
+        "fr": "bien visible",
+        "en": "clearly visible"
+      },
+      {
+        "id": "12-13",
+        "type": "V",
+        "fr": "un avis sincère",
+        "en": "an honest review"
+      },
+      {
+        "id": "12-14",
+        "type": "V",
+        "fr": "une expérience réelle",
+        "en": "a genuine experience"
+      },
+      {
+        "id": "12-15",
+        "type": "V",
+        "fr": "une récompense",
+        "en": "a reward"
+      },
+      {
+        "id": "12-16",
+        "type": "V",
+        "fr": "une remise",
+        "en": "a discount"
+      },
+      {
+        "id": "12-17",
+        "type": "V",
+        "fr": "déjà",
+        "en": "already"
+      },
+      {
+        "id": "12-18",
+        "type": "P",
+        "fr": "En quelques secondes.",
+        "en": "In a few seconds."
+      },
+      {
+        "id": "12-19",
+        "type": "P",
+        "fr": "Un accès direct.",
+        "en": "Direct access."
+      },
+      {
+        "id": "12-20",
+        "type": "P",
+        "fr": "À portée de main.",
+        "en": "Within reach."
+      },
+      {
+        "id": "12-21",
+        "type": "P",
+        "fr": "Si vous le souhaitez.",
+        "en": "If you wish."
+      },
+      {
+        "id": "12-22",
+        "type": "P",
+        "fr": "Sans récompense.",
+        "en": "Without a reward."
+      },
+      {
+        "id": "12-23",
+        "type": "S",
+        "fr": "Le lien direct évite de chercher la fiche à la main.",
+        "en": "The direct link saves searching for the profile manually."
+      },
+      {
+        "id": "12-24",
+        "type": "S",
+        "fr": "La carte peut rester visible à la caisse.",
+        "en": "The card can stay visible at the till."
+      },
+      {
+        "id": "12-25",
+        "type": "S",
+        "fr": "Chaque client décide librement s’il souhaite laisser un avis.",
+        "en": "Each customer is free to decide whether to leave a review."
+      },
+      {
+        "id": "12-26",
+        "type": "S",
+        "fr": "Le client accède directement au formulaire d’avis.",
+        "en": "The customer goes straight to the review form."
+      },
+      {
+        "id": "12-27",
+        "type": "S",
+        "fr": "Il n’a pas besoin de chercher le nom du magasin.",
+        "en": "They don’t need to search for the shop’s name."
+      },
+      {
+        "id": "12-28",
+        "type": "S",
+        "fr": "Vous pourriez poser la carte près de la caisse.",
+        "en": "You could put the card near the checkout."
+      },
+      {
+        "id": "12-29",
+        "type": "S",
+        "fr": "Vous pouvez inviter vos clients à laisser un avis sincère.",
+        "en": "You can invite your customers to leave an honest review."
+      },
+      {
+        "id": "12-30",
+        "type": "S",
+        "fr": "Demandez un retour sur leur expérience, sans proposer de remise.",
+        "en": "Ask for feedback on their experience without offering a discount."
+      },
+      {
+        "id": "12-31",
+        "type": "S",
+        "fr": "Où avez-vous placé votre code QR ?",
+        "en": "Where have you put your QR code?"
+      },
+      {
+        "id": "12-32",
+        "type": "S",
+        "fr": "La carte peut compléter votre affichage, si vous avez besoin d’un support au comptoir.",
+        "en": "The card can supplement your sign if you need something at the counter."
+      },
+      {
+        "id": "12-33",
+        "type": "S",
+        "fr": "Qu’est-ce que ça change pour mes clients ?",
+        "en": "What difference does it make for my customers?"
+      },
+      {
+        "id": "12-34",
+        "type": "R",
+        "fr": "Qu’est-ce que ça change pour mes clients ?",
+        "en": "What difference does it make for my customers?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "12-35",
+        "type": "R",
+        "fr": "Ils accèdent directement au formulaire d’avis.",
+        "en": "They go straight to the review form.",
+        "role": "You"
+      },
+      {
+        "id": "12-36",
+        "type": "R",
+        "fr": "D’accord, c’est plus simple.",
+        "en": "Okay, that’s simpler.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "12-37",
+        "type": "R",
+        "fr": "Oui, et ils restent libres de laisser un avis.",
+        "en": "Yes, and it’s up to them whether to leave a review.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Making a concrete comparison",
+      "notes": "Use the comparative to say a step is easier. Choose the subject clearly so customers know what actually becomes simpler.",
+      "examples": [
+        {
+          "fr": "C’est plus simple pour vos clients.",
+          "en": "It’s easier for your customers."
+        },
+        {
+          "fr": "Le formulaire est plus facile à trouver.",
+          "en": "The form is easier to find."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The owner asks what the card makes easier. Describe the saved step.",
+      "options": [
+        {
+          "fr": "Le client accède au formulaire sans chercher le magasin.",
+          "en": "The customer opens the form without looking up the shop."
+        },
+        {
+          "fr": "Le client peut lire les horaires du magasin.",
+          "en": "The customer can check the shop’s opening hours."
+        },
+        {
+          "fr": "Le client peut écrire un commentaire.",
+          "en": "The customer can write a comment."
+        }
+      ],
+      "correct": 0,
+      "explanation": "This explains the shortcut the card provides."
+    }
+  },
+  {
+    "title": "Demonstrating the product",
+    "goal": "Respond when the phone or link isn’t working.",
+    "setting": "Supermarket",
+    "personality": "Technically inexperienced",
+    "coach": "Rehearse the three checks aloud: camera, internet connection and correct business profile. If the demo fails, offer a simple next step.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "13-1",
+        "type": "V",
+        "fr": "un essai",
+        "en": "a test run"
+      },
+      {
+        "id": "13-2",
+        "type": "V",
+        "fr": "une connexion Internet",
+        "en": "an internet connection"
+      },
+      {
+        "id": "13-3",
+        "type": "V",
+        "fr": "un réseau mobile",
+        "en": "a mobile network"
+      },
+      {
+        "id": "13-4",
+        "type": "V",
+        "fr": "un code illisible",
+        "en": "an unreadable code"
+      },
+      {
+        "id": "13-5",
+        "type": "V",
+        "fr": "un lien cassé",
+        "en": "a broken link"
+      },
+      {
+        "id": "13-6",
+        "type": "V",
+        "fr": "la connexion Internet",
+        "en": "the internet connection"
+      },
+      {
+        "id": "13-7",
+        "type": "V",
+        "fr": "le réseau",
+        "en": "the network or signal"
+      },
+      {
+        "id": "13-8",
+        "type": "V",
+        "fr": "un autre téléphone",
+        "en": "another phone"
+      },
+      {
+        "id": "13-9",
+        "type": "V",
+        "fr": "le bon établissement",
+        "en": "the correct business"
+      },
+      {
+        "id": "13-10",
+        "type": "V",
+        "fr": "un lien incorrect",
+        "en": "an incorrect link"
+      },
+      {
+        "id": "13-11",
+        "type": "V",
+        "fr": "un code QR",
+        "en": "a QR code"
+      },
+      {
+        "id": "13-12",
+        "type": "V",
+        "fr": "l’appareil photo",
+        "en": "the camera"
+      },
+      {
+        "id": "13-13",
+        "type": "V",
+        "fr": "scanner",
+        "en": "to scan"
+      },
+      {
+        "id": "13-14",
+        "type": "V",
+        "fr": "l’écran",
+        "en": "the screen"
+      },
+      {
+        "id": "13-15",
+        "type": "V",
+        "fr": "un smartphone",
+        "en": "a smartphone"
+      },
+      {
+        "id": "13-16",
+        "type": "V",
+        "fr": "ouvrir le lien",
+        "en": "to open the link"
+      },
+      {
+        "id": "13-17",
+        "type": "V",
+        "fr": "le NFC",
+        "en": "NFC"
+      },
+      {
+        "id": "13-18",
+        "type": "P",
+        "fr": "On vérifie ensemble ?",
+        "en": "Shall we check together?"
+      },
+      {
+        "id": "13-19",
+        "type": "P",
+        "fr": "Ça arrive.",
+        "en": "It happens."
+      },
+      {
+        "id": "13-20",
+        "type": "P",
+        "fr": "Comme ceci.",
+        "en": "Like this."
+      },
+      {
+        "id": "13-21",
+        "type": "P",
+        "fr": "Vous voyez le lien ?",
+        "en": "Can you see the link?"
+      },
+      {
+        "id": "13-22",
+        "type": "P",
+        "fr": "Sans contact.",
+        "en": "Contactless."
+      },
+      {
+        "id": "13-23",
+        "type": "S",
+        "fr": "Je vais vous montrer les deux méthodes.",
+        "en": "I’ll show you both methods."
+      },
+      {
+        "id": "13-24",
+        "type": "S",
+        "fr": "Si le téléphone n’a pas de réseau, essayons avec le Wi-Fi.",
+        "en": "If the phone has no reception, let’s try Wi-Fi."
+      },
+      {
+        "id": "13-25",
+        "type": "S",
+        "fr": "Une fois le lien ouvert, vérifions le nom de la boutique.",
+        "en": "Once the link opens, let’s check the shop name."
+      },
+      {
+        "id": "13-26",
+        "type": "S",
+        "fr": "On peut vérifier si le lien ouvre la fiche du bon établissement.",
+        "en": "We can check whether the link opens the correct business profile."
+      },
+      {
+        "id": "13-27",
+        "type": "S",
+        "fr": "Si le code ne s’affiche pas bien, je peux vous montrer le lien directement.",
+        "en": "If the code doesn’t display well, I can show you the link directly."
+      },
+      {
+        "id": "13-28",
+        "type": "S",
+        "fr": "Appuyez sur le lien qui s’affiche à l’écran.",
+        "en": "Tap the link that appears on the screen."
+      },
+      {
+        "id": "13-29",
+        "type": "S",
+        "fr": "Scannez le code avec votre téléphone.",
+        "en": "Scan the code with your phone."
+      },
+      {
+        "id": "13-30",
+        "type": "S",
+        "fr": "Approchez le dos du téléphone de la carte.",
+        "en": "Bring the back of the phone close to the card."
+      },
+      {
+        "id": "13-31",
+        "type": "S",
+        "fr": "Si le NFC ne réagit pas, essayez le code QR.",
+        "en": "If NFC doesn’t respond, try the QR code."
+      },
+      {
+        "id": "13-32",
+        "type": "S",
+        "fr": "Je vous montre le parcours du client jusqu’au formulaire.",
+        "en": "I’ll show you what the customer does to reach the form."
+      },
+      {
+        "id": "13-33",
+        "type": "S",
+        "fr": "Vérifions le nom de votre établissement avant de terminer.",
+        "en": "Let’s check your business name before we finish."
+      },
+      {
+        "id": "13-34",
+        "type": "R",
+        "fr": "Le lien ne s’ouvre pas.",
+        "en": "The link won’t open.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "13-35",
+        "type": "R",
+        "fr": "Vérifions que le téléphone est connecté à Internet.",
+        "en": "Let’s check that the phone is connected to the internet.",
+        "role": "You"
+      },
+      {
+        "id": "13-36",
+        "type": "R",
+        "fr": "Je n’ai pas de réseau ici.",
+        "en": "I have no signal here.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "13-37",
+        "type": "R",
+        "fr": "On peut essayer près de l’entrée.",
+        "en": "We can try near the entrance.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Troubleshooting together",
+      "notes": "The first-person plural imperative lets you propose checking something together. To confirm a fact, use a clause after the command. To investigate a possibility, use the structure for ‘check whether’.",
+      "examples": [
+        {
+          "fr": "Vérifions que le téléphone est connecté à Internet.",
+          "en": "Let’s check that the phone is connected to the internet."
+        },
+        {
+          "fr": "On peut vérifier si le lien fonctionne.",
+          "en": "We can check whether the link works."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The link opens, but it looks like the profile of another shop.",
+      "options": [
+        {
+          "fr": "Essayons de nous rapprocher de l’entrée pour avoir du réseau.",
+          "en": "Let’s move closer to the entrance to get reception."
+        },
+        {
+          "fr": "Appuyez sur le lien pour ouvrir la page.",
+          "en": "Tap the link to open the page."
+        },
+        {
+          "fr": "Vérifions si le lien ouvre la fiche du bon établissement.",
+          "en": "Let’s check whether the link opens the correct business profile."
+        }
+      ],
+      "correct": 2,
+      "explanation": "The link opens successfully, so check which business profile it targets."
+    }
+  },
+  {
+    "title": "Complete product presentation",
+    "goal": "Run a full demo and recover from a hiccup.",
+    "setting": "Restaurant",
+    "personality": "Curious",
+    "coach": "Use a sample review link or code without posting a test review. Rehearse a smooth demo and a second run with one deliberately failed step.",
+    "minutes": 45,
+    "items": [
+      {
+        "id": "14-1",
+        "type": "V",
+        "fr": "une présentation",
+        "en": "a presentation"
+      },
+      {
+        "id": "14-2",
+        "type": "V",
+        "fr": "une étape",
+        "en": "a step"
+      },
+      {
+        "id": "14-3",
+        "type": "V",
+        "fr": "une vérification",
+        "en": "a check"
+      },
+      {
+        "id": "14-4",
+        "type": "V",
+        "fr": "une démonstration complète",
+        "en": "a full demonstration"
+      },
+      {
+        "id": "14-5",
+        "type": "V",
+        "fr": "un dernier point",
+        "en": "one final point"
+      },
+      {
+        "id": "14-6",
+        "type": "V",
+        "fr": "un usage quotidien",
+        "en": "an everyday use"
+      },
+      {
+        "id": "14-7",
+        "type": "V",
+        "fr": "le parcours client",
+        "en": "the customer journey"
+      },
+      {
+        "id": "14-8",
+        "type": "V",
+        "fr": "l’étape suivante",
+        "en": "the next step"
+      },
+      {
+        "id": "14-9",
+        "type": "V",
+        "fr": "tester",
+        "en": "to test"
+      },
+      {
+        "id": "14-10",
+        "type": "V",
+        "fr": "un client",
+        "en": "a customer"
+      },
+      {
+        "id": "14-11",
+        "type": "V",
+        "fr": "une cliente",
+        "en": "a customer"
+      },
+      {
+        "id": "14-12",
+        "type": "V",
+        "fr": "laisser un avis",
+        "en": "to leave a review"
+      },
+      {
+        "id": "14-13",
+        "type": "V",
+        "fr": "le formulaire",
+        "en": "the form"
+      },
+      {
+        "id": "14-14",
+        "type": "V",
+        "fr": "un avis Google",
+        "en": "a Google review"
+      },
+      {
+        "id": "14-15",
+        "type": "V",
+        "fr": "le magasin",
+        "en": "the shop"
+      },
+      {
+        "id": "14-16",
+        "type": "V",
+        "fr": "un code QR",
+        "en": "a QR code"
+      },
+      {
+        "id": "14-17",
+        "type": "V",
+        "fr": "l’appareil photo",
+        "en": "the camera"
+      },
+      {
+        "id": "14-18",
+        "type": "P",
+        "fr": "On essaie ensemble ?",
+        "en": "Shall we try it together?"
+      },
+      {
+        "id": "14-19",
+        "type": "P",
+        "fr": "Étape par étape.",
+        "en": "Step by step."
+      },
+      {
+        "id": "14-20",
+        "type": "P",
+        "fr": "Voici la carte.",
+        "en": "Here’s the card."
+      },
+      {
+        "id": "14-21",
+        "type": "P",
+        "fr": "Un avis sur Google.",
+        "en": "A review on Google."
+      },
+      {
+        "id": "14-22",
+        "type": "P",
+        "fr": "Comme ceci.",
+        "en": "Like this."
+      },
+      {
+        "id": "14-23",
+        "type": "S",
+        "fr": "D’abord, voici la carte que vous pouvez poser à la caisse.",
+        "en": "First, here’s the card you can put at the till."
+      },
+      {
+        "id": "14-24",
+        "type": "S",
+        "fr": "Ensuite, ouvrez le lien qui s’affiche.",
+        "en": "Next, open the link that appears."
+      },
+      {
+        "id": "14-25",
+        "type": "S",
+        "fr": "Vous voyez le nom de votre restaurant à l’écran ?",
+        "en": "Do you see the name of your restaurant on the screen?"
+      },
+      {
+        "id": "14-26",
+        "type": "S",
+        "fr": "Je vous montre le parcours du client jusqu’au formulaire.",
+        "en": "I’ll show you what the customer does to reach the form."
+      },
+      {
+        "id": "14-27",
+        "type": "S",
+        "fr": "Vérifions le nom de votre établissement avant de terminer.",
+        "en": "Let’s check your business name before we finish."
+      },
+      {
+        "id": "14-28",
+        "type": "S",
+        "fr": "Cette carte permet à vos clients de laisser un avis sur Google.",
+        "en": "This card lets your customers leave a review on Google."
+      },
+      {
+        "id": "14-29",
+        "type": "S",
+        "fr": "Elle ouvre le formulaire d’avis de votre établissement.",
+        "en": "It opens the review form for your business."
+      },
+      {
+        "id": "14-30",
+        "type": "S",
+        "fr": "Appuyez sur le lien qui s’affiche à l’écran.",
+        "en": "Tap the link that appears on the screen."
+      },
+      {
+        "id": "14-31",
+        "type": "S",
+        "fr": "Scannez le code avec votre téléphone.",
+        "en": "Scan the code with your phone."
+      },
+      {
+        "id": "14-32",
+        "type": "S",
+        "fr": "Le client doit être connecté à un compte Google pour laisser un avis.",
+        "en": "The customer must be signed in to a Google Account to leave a review."
+      },
+      {
+        "id": "14-33",
+        "type": "S",
+        "fr": "Il peut choisir une note, écrire un commentaire et publier son avis.",
+        "en": "They can choose a rating, write a comment and post their review."
+      },
+      {
+        "id": "14-34",
+        "type": "R",
+        "fr": "Est-ce qu’on peut faire un essai ?",
+        "en": "Can we try it?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "14-35",
+        "type": "R",
+        "fr": "Oui, scannez le code QR et ouvrez le lien.",
+        "en": "Yes, scan the QR code and open the link.",
+        "role": "You"
+      },
+      {
+        "id": "14-36",
+        "type": "R",
+        "fr": "Je vois le nom de ma boutique.",
+        "en": "I see my shop’s name.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "14-37",
+        "type": "R",
+        "fr": "Parfait, on peut s’arrêter ici pour la démonstration.",
+        "en": "Great, we can stop here for the demo.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Sequencing a demonstration",
+      "notes": "Use an expression for ‘before’ followed by an infinitive when the same person performs both actions. A short connector for ‘then’ helps the listener follow steps in order.",
+      "examples": [
+        {
+          "fr": "Vérifions le nom de l’établissement avant de terminer.",
+          "en": "Let’s check the business name before finishing."
+        },
+        {
+          "fr": "Scannez le code, puis ouvrez le lien.",
+          "en": "Scan the code, then open the link."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The owner sees their own business name on the review form during the demo. Close the demonstration.",
+      "options": [
+        {
+          "fr": "Essayons avec le code QR, le lien ne s’ouvre pas.",
+          "en": "Let’s try the QR code, the link won’t open."
+        },
+        {
+          "fr": "Parfait, on peut s’arrêter ici pour la démonstration.",
+          "en": "Great, we can stop here for the demonstration."
+        },
+        {
+          "fr": "Vérifions d’abord le nom d’un autre magasin.",
+          "en": "Let’s check another shop’s name first."
+        }
+      ],
+      "correct": 1,
+      "explanation": "The demo successfully reached the right form. There’s no need to publish a test review."
+    }
+  }
+]

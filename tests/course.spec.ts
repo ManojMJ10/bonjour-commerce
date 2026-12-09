@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test("Day 1 lesson, libraries, seller role-play, and responsive navigation", async ({ page }) => {
   await page.goto("./");
-  await expect(page.getByRole("heading", { name: "The first hello" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Greetings and polite expressions" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Polite questions with vous" })).toBeVisible();
   await page.getByRole("link", { name: "Vocabulary", exact: true }).click();
   await page.getByRole("combobox", { name: "Filter by lesson" }).selectOption("1");
@@ -25,9 +25,9 @@ test("Day 1 lesson, libraries, seller role-play, and responsive navigation", asy
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByRole("button", { name: "Open lessons" }).click();
-  await page.getByRole("link", { name: "Day 1, The first hello" }).click();
+  await page.getByRole("link", { name: "Day 1, Greetings and polite expressions" }).click();
   await expect(page.getByRole("navigation", { name: "Course lessons" })).toBeHidden();
-  await expect(page.getByRole("heading", { name: "The first hello" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Greetings and polite expressions" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });
 
@@ -134,10 +134,10 @@ test("Existing progress is recovered and a selected word can be saved on its own
     }));
   });
   await page.goto("./");
-  await expect(page.getByRole("heading", { name: "Final shop simulation" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Final practical examination" })).toBeVisible();
   await expect(page.getByRole("progressbar", { name: "Completed lessons" })).toHaveJSProperty("value", 2);
-  await page.getByRole("button", { name: "WEEK 1 The first visit" }).click();
-  await page.getByRole("link", { name: "Day 1, The first hello, completed" }).click();
+  await page.getByRole("button", { name: "WEEK 1 French foundations" }).click();
+  await page.getByRole("link", { name: "Day 1, Greetings and polite expressions, completed" }).click();
   await expect(page.getByRole("button", { name: "Completed", exact: true })).toBeVisible();
   await page.locator("[data-french]").filter({ hasText: /^une boutique$/ }).evaluate((element) => {
     const range = document.createRange();

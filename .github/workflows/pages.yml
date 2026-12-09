@@ -28,6 +28,17 @@ jobs:
           node-version: '22'
       - name: Install dependencies
         run: npm ci
+      - name: Generate the pronunciation reference
+        if: hashFiles('content/pronunciation.json') == ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends espeak-ng
+          node scripts/generate-ipa.mjs
+      - name: Preserve generated pronunciation reference
+        uses: actions/upload-artifact@v6
+        with:
+          name: pronunciation-reference
+          path: content/pronunciation.json
       - name: Lint
         run: npm run lint
       - name: Type check

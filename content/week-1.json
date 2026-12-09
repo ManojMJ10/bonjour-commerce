@@ -1,0 +1,1889 @@
+[
+  {
+    "title": "Greetings and polite expressions",
+    "goal": "Greet a shopkeeper and ask for one minute.",
+    "setting": "Neighborhood bakery",
+    "personality": "Friendly",
+    "coach": "Address shopkeepers formally. In the first syllable of the greeting, let air flow through your nose and keep the final consonant silent. Listen and repeat three times, then say your opener from memory.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "1-27",
+        "type": "S",
+        "fr": "Vous avez une minute ?",
+        "en": "Do you have a minute?"
+      },
+      {
+        "id": "1-18",
+        "type": "P",
+        "fr": "Bonjour !",
+        "en": "Hello!"
+      },
+      {
+        "id": "1-8",
+        "type": "V",
+        "fr": "un commerce",
+        "en": "a business or shop"
+      },
+      {
+        "id": "1-1",
+        "type": "V",
+        "fr": "une salutation",
+        "en": "a greeting"
+      },
+      {
+        "id": "1-2",
+        "type": "V",
+        "fr": "une formule de politesse",
+        "en": "a polite expression"
+      },
+      {
+        "id": "1-3",
+        "type": "V",
+        "fr": "l’accueil",
+        "en": "the welcome"
+      },
+      {
+        "id": "1-4",
+        "type": "V",
+        "fr": "le matin",
+        "en": "the morning"
+      },
+      {
+        "id": "1-5",
+        "type": "V",
+        "fr": "un instant",
+        "en": "a moment"
+      },
+      {
+        "id": "1-6",
+        "type": "V",
+        "fr": "la journée",
+        "en": "the day"
+      },
+      {
+        "id": "1-7",
+        "type": "V",
+        "fr": "la soirée",
+        "en": "the evening"
+      },
+      {
+        "id": "1-9",
+        "type": "V",
+        "fr": "une boutique",
+        "en": "a shop"
+      },
+      {
+        "id": "1-10",
+        "type": "V",
+        "fr": "une minute",
+        "en": "one minute"
+      },
+      {
+        "id": "1-11",
+        "type": "V",
+        "fr": "le bon moment",
+        "en": "a good time"
+      },
+      {
+        "id": "1-12",
+        "type": "V",
+        "fr": "madame",
+        "en": "madam or ma’am"
+      },
+      {
+        "id": "1-13",
+        "type": "V",
+        "fr": "monsieur",
+        "en": "sir"
+      },
+      {
+        "id": "1-14",
+        "type": "V",
+        "fr": "occupé",
+        "en": "busy"
+      },
+      {
+        "id": "1-15",
+        "type": "V",
+        "fr": "la caisse",
+        "en": "the checkout"
+      },
+      {
+        "id": "1-16",
+        "type": "V",
+        "fr": "cet après-midi",
+        "en": "this afternoon"
+      },
+      {
+        "id": "1-17",
+        "type": "V",
+        "fr": "vers quinze heures",
+        "en": "around 3 p.m."
+      },
+      {
+        "id": "1-19",
+        "type": "P",
+        "fr": "Excusez-moi.",
+        "en": "Excuse me."
+      },
+      {
+        "id": "1-20",
+        "type": "P",
+        "fr": "Merci, bonne journée !",
+        "en": "Thank you, have a nice day!"
+      },
+      {
+        "id": "1-21",
+        "type": "P",
+        "fr": "Bonsoir !",
+        "en": "Good evening!"
+      },
+      {
+        "id": "1-22",
+        "type": "P",
+        "fr": "Au revoir !",
+        "en": "Goodbye!"
+      },
+      {
+        "id": "1-23",
+        "type": "S",
+        "fr": "Bonjour, madame.",
+        "en": "Hello, ma’am."
+      },
+      {
+        "id": "1-24",
+        "type": "S",
+        "fr": "Désolé de vous déranger.",
+        "en": "Sorry to interrupt."
+      },
+      {
+        "id": "1-25",
+        "type": "S",
+        "fr": "Je vous remercie pour votre temps.",
+        "en": "Thank you for your time."
+      },
+      {
+        "id": "1-26",
+        "type": "S",
+        "fr": "Bonne fin de journée !",
+        "en": "Enjoy the rest of your day!"
+      },
+      {
+        "id": "1-28",
+        "type": "S",
+        "fr": "Est-ce que je peux vous parler un instant ?",
+        "en": "May I speak with you for a moment?"
+      },
+      {
+        "id": "1-29",
+        "type": "S",
+        "fr": "Bonjour Madame, je peux vous parler un instant ?",
+        "en": "Hello, ma’am, may I speak with you for a moment?"
+      },
+      {
+        "id": "1-30",
+        "type": "S",
+        "fr": "Est-ce que je tombe mal ?",
+        "en": "Is this a bad time?"
+      },
+      {
+        "id": "1-31",
+        "type": "S",
+        "fr": "Ça vous irait si je repassais cet après-midi ?",
+        "en": "Would it suit you if I came back this afternoon?"
+      },
+      {
+        "id": "1-32",
+        "type": "S",
+        "fr": "Vous vous occupez de la fiche Google du magasin ?",
+        "en": "Do you look after the shop’s Google Business Profile?"
+      },
+      {
+        "id": "1-33",
+        "type": "S",
+        "fr": "Est-ce que la personne qui gère les avis Google est disponible ?",
+        "en": "Is the person who handles Google reviews available?"
+      },
+      {
+        "id": "1-34",
+        "type": "R",
+        "fr": "Bonjour, je peux vous aider ?",
+        "en": "Hello, can I help you?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "1-35",
+        "type": "R",
+        "fr": "Bonjour ! Vous avez une minute ?",
+        "en": "Hello! Do you have a minute?",
+        "role": "You"
+      },
+      {
+        "id": "1-36",
+        "type": "R",
+        "fr": "Oui, je vous écoute.",
+        "en": "Yes, I’m listening.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "1-37",
+        "type": "R",
+        "fr": "Merci !",
+        "en": "Thank you!",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Polite questions with vous",
+      "notes": "Address a shopkeeper with the formal second-person pronoun. In everyday conversation, a rising tone can turn a statement into a question. A question marker at the beginning is another natural option. In the first example, the final consonant of the pronoun links to the following vowel with a z sound.",
+      "examples": [
+        {
+          "fr": "Vous avez une minute ?",
+          "en": "Do you have a minute?"
+        },
+        {
+          "fr": "Est-ce que je peux vous parler ?",
+          "en": "May I speak with you?"
+        },
+        {
+          "fr": "Vous êtes disponible ?",
+          "en": "Are you available?"
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "You enter a shop and want to ask politely for one minute. Which opener fits?",
+      "options": [
+        {
+          "fr": "Tu as une minute ?",
+          "en": "Do you have a minute? (informal)"
+        },
+        {
+          "fr": "Bonjour, vous avez une minute ?",
+          "en": "Hello, do you have a minute?"
+        },
+        {
+          "fr": "Je vous laisse travailler.",
+          "en": "I’ll let you get back to work."
+        }
+      ],
+      "correct": 1,
+      "explanation": "Greet the shopkeeper first and use the formal second person for a first visit."
+    }
+  },
+  {
+    "title": "Introducing yourself professionally",
+    "goal": "Say who you are and why you’ve come in.",
+    "setting": "Local café",
+    "personality": "Curious",
+    "coach": "Practice the rhythm of introducing yourself in two short sentences. Substitute your own name aloud after listening to the model.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "2-1",
+        "type": "V",
+        "fr": "un prénom",
+        "en": "a first name"
+      },
+      {
+        "id": "2-2",
+        "type": "V",
+        "fr": "un nom de famille",
+        "en": "a surname"
+      },
+      {
+        "id": "2-3",
+        "type": "V",
+        "fr": "une entreprise locale",
+        "en": "a local company"
+      },
+      {
+        "id": "2-4",
+        "type": "V",
+        "fr": "un représentant",
+        "en": "a representative"
+      },
+      {
+        "id": "2-5",
+        "type": "V",
+        "fr": "un échantillon",
+        "en": "a sample"
+      },
+      {
+        "id": "2-6",
+        "type": "V",
+        "fr": "un produit",
+        "en": "a product"
+      },
+      {
+        "id": "2-7",
+        "type": "V",
+        "fr": "je m’appelle",
+        "en": "my name is"
+      },
+      {
+        "id": "2-8",
+        "type": "V",
+        "fr": "je propose",
+        "en": "I offer"
+      },
+      {
+        "id": "2-9",
+        "type": "V",
+        "fr": "une carte",
+        "en": "a card"
+      },
+      {
+        "id": "2-10",
+        "type": "V",
+        "fr": "un avis",
+        "en": "a review"
+      },
+      {
+        "id": "2-11",
+        "type": "V",
+        "fr": "un commerce",
+        "en": "a business or shop"
+      },
+      {
+        "id": "2-12",
+        "type": "V",
+        "fr": "une boutique",
+        "en": "a shop"
+      },
+      {
+        "id": "2-13",
+        "type": "V",
+        "fr": "une minute",
+        "en": "one minute"
+      },
+      {
+        "id": "2-14",
+        "type": "V",
+        "fr": "le bon moment",
+        "en": "a good time"
+      },
+      {
+        "id": "2-15",
+        "type": "V",
+        "fr": "madame",
+        "en": "madam or ma’am"
+      },
+      {
+        "id": "2-16",
+        "type": "V",
+        "fr": "monsieur",
+        "en": "sir"
+      },
+      {
+        "id": "2-17",
+        "type": "V",
+        "fr": "une démonstration",
+        "en": "a demonstration"
+      },
+      {
+        "id": "2-18",
+        "type": "P",
+        "fr": "Enchanté !",
+        "en": "Nice to meet you!"
+      },
+      {
+        "id": "2-19",
+        "type": "P",
+        "fr": "Je me présente.",
+        "en": "Let me introduce myself."
+      },
+      {
+        "id": "2-20",
+        "type": "P",
+        "fr": "Bonjour !",
+        "en": "Hello!"
+      },
+      {
+        "id": "2-21",
+        "type": "P",
+        "fr": "Excusez-moi.",
+        "en": "Excuse me."
+      },
+      {
+        "id": "2-22",
+        "type": "P",
+        "fr": "Merci, bonne journée !",
+        "en": "Thank you, have a nice day!"
+      },
+      {
+        "id": "2-23",
+        "type": "S",
+        "fr": "Je suis vendeur indépendant.",
+        "en": "I’m an independent salesperson."
+      },
+      {
+        "id": "2-24",
+        "type": "S",
+        "fr": "Je travaille avec des commerces du quartier.",
+        "en": "I work with local shops."
+      },
+      {
+        "id": "2-25",
+        "type": "S",
+        "fr": "Je viens vous présenter un produit.",
+        "en": "I’m here to show you a product."
+      },
+      {
+        "id": "2-26",
+        "type": "S",
+        "fr": "Bonjour, je m’appelle Manoj.",
+        "en": "Hello, my name is Manoj."
+      },
+      {
+        "id": "2-27",
+        "type": "S",
+        "fr": "Je propose des cartes pour les avis Google.",
+        "en": "I offer cards for Google reviews."
+      },
+      {
+        "id": "2-28",
+        "type": "S",
+        "fr": "Vous avez une minute ?",
+        "en": "Do you have a minute?"
+      },
+      {
+        "id": "2-29",
+        "type": "S",
+        "fr": "Est-ce que je peux vous parler un instant ?",
+        "en": "May I speak with you for a moment?"
+      },
+      {
+        "id": "2-30",
+        "type": "S",
+        "fr": "Bonjour Madame, je peux vous parler un instant ?",
+        "en": "Hello, ma’am, may I speak with you for a moment?"
+      },
+      {
+        "id": "2-31",
+        "type": "S",
+        "fr": "Je peux vous faire une démonstration rapide.",
+        "en": "I can give you a quick demo."
+      },
+      {
+        "id": "2-32",
+        "type": "S",
+        "fr": "Si ce n’est pas le bon moment, je peux repasser.",
+        "en": "If this isn’t a good time, I can come back."
+      },
+      {
+        "id": "2-33",
+        "type": "S",
+        "fr": "Cette carte permet à vos clients de laisser un avis sur Google.",
+        "en": "This card lets your customers leave a review on Google."
+      },
+      {
+        "id": "2-34",
+        "type": "R",
+        "fr": "Bonjour. C’est à quel sujet ?",
+        "en": "Hello. What is it about?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "2-35",
+        "type": "R",
+        "fr": "Je m’appelle Manoj. Je propose des cartes pour les avis Google.",
+        "en": "My name is Manoj. I offer cards for Google reviews.",
+        "role": "You"
+      },
+      {
+        "id": "2-36",
+        "type": "R",
+        "fr": "D’accord, je vous écoute.",
+        "en": "Okay, I’m listening.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "2-37",
+        "type": "R",
+        "fr": "Je peux vous montrer une carte.",
+        "en": "I can show you a card.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Introducing yourself in the present",
+      "notes": "Use the reflexive form of ‘to call oneself’ to give your name. To explain what you sell, follow the present-tense sales verb with the product. Give your name and purpose as two short sentences.",
+      "examples": [
+        {
+          "fr": "Je m’appelle Manoj.",
+          "en": "My name is Manoj."
+        },
+        {
+          "fr": "Je propose des cartes pour les avis Google.",
+          "en": "I offer cards for Google reviews."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "A shopkeeper asks what brings you in. How do you answer?",
+      "options": [
+        {
+          "fr": "Je viens récupérer une commande.",
+          "en": "I’m here to pick up an order."
+        },
+        {
+          "fr": "Je m’appelle Manoj et je propose des cartes pour les avis Google.",
+          "en": "My name is Manoj and I offer cards for Google reviews."
+        },
+        {
+          "fr": "Je peux revenir demain matin.",
+          "en": "I can come back tomorrow morning."
+        }
+      ],
+      "correct": 1,
+      "explanation": "Give your name and say why you’re there in the same turn."
+    }
+  },
+  {
+    "title": "Essential shop and business vocabulary",
+    "goal": "Find out who handles the shop’s Google Business Profile.",
+    "setting": "Hotel reception",
+    "personality": "Helpful",
+    "coach": "Use the paired forms in the vocabulary. If someone else is in charge, ask when to come back instead of restarting your pitch.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "3-1",
+        "type": "V",
+        "fr": "la réception",
+        "en": "the reception desk"
+      },
+      {
+        "id": "3-2",
+        "type": "V",
+        "fr": "une enseigne",
+        "en": "a retail chain or shop sign"
+      },
+      {
+        "id": "3-3",
+        "type": "V",
+        "fr": "un rayon",
+        "en": "a department or aisle"
+      },
+      {
+        "id": "3-4",
+        "type": "V",
+        "fr": "une caisse",
+        "en": "a till"
+      },
+      {
+        "id": "3-5",
+        "type": "V",
+        "fr": "un employé",
+        "en": "an employee"
+      },
+      {
+        "id": "3-6",
+        "type": "V",
+        "fr": "la responsable",
+        "en": "the manager or person in charge"
+      },
+      {
+        "id": "3-7",
+        "type": "V",
+        "fr": "la fiche Google",
+        "en": "the Google Business Profile"
+      },
+      {
+        "id": "3-8",
+        "type": "V",
+        "fr": "être disponible",
+        "en": "to be available"
+      },
+      {
+        "id": "3-9",
+        "type": "V",
+        "fr": "le gérant",
+        "en": "the owner-manager"
+      },
+      {
+        "id": "3-10",
+        "type": "V",
+        "fr": "la gérante",
+        "en": "the owner-manager"
+      },
+      {
+        "id": "3-11",
+        "type": "V",
+        "fr": "une boulangerie",
+        "en": "a bakery"
+      },
+      {
+        "id": "3-12",
+        "type": "V",
+        "fr": "un salon de coiffure",
+        "en": "a hair salon"
+      },
+      {
+        "id": "3-13",
+        "type": "V",
+        "fr": "l’addition",
+        "en": "the bill at a restaurant"
+      },
+      {
+        "id": "3-14",
+        "type": "V",
+        "fr": "à la fin du rendez-vous",
+        "en": "at the end of the appointment"
+      },
+      {
+        "id": "3-15",
+        "type": "V",
+        "fr": "un restaurant",
+        "en": "a restaurant"
+      },
+      {
+        "id": "3-16",
+        "type": "V",
+        "fr": "un café",
+        "en": "a café"
+      },
+      {
+        "id": "3-17",
+        "type": "V",
+        "fr": "un institut de beauté",
+        "en": "a beauty salon"
+      },
+      {
+        "id": "3-18",
+        "type": "P",
+        "fr": "À qui puis-je m’adresser ?",
+        "en": "Who can I speak to?"
+      },
+      {
+        "id": "3-19",
+        "type": "P",
+        "fr": "D’accord, merci.",
+        "en": "Okay, thank you."
+      },
+      {
+        "id": "3-20",
+        "type": "P",
+        "fr": "Selon votre activité.",
+        "en": "Depending on your business."
+      },
+      {
+        "id": "3-21",
+        "type": "P",
+        "fr": "Au moment de l’addition.",
+        "en": "When you bring the bill."
+      },
+      {
+        "id": "3-22",
+        "type": "P",
+        "fr": "Comment ça se passe ?",
+        "en": "How does it work at the moment?"
+      },
+      {
+        "id": "3-23",
+        "type": "S",
+        "fr": "Le rayon est au fond du magasin.",
+        "en": "The department is at the back of the shop."
+      },
+      {
+        "id": "3-24",
+        "type": "S",
+        "fr": "La réception est à l’entrée.",
+        "en": "Reception is at the entrance."
+      },
+      {
+        "id": "3-25",
+        "type": "S",
+        "fr": "La personne qui tient la boutique est-elle là ?",
+        "en": "Is the person who runs the shop here?"
+      },
+      {
+        "id": "3-26",
+        "type": "S",
+        "fr": "Vous vous occupez de la fiche Google du magasin ?",
+        "en": "Do you look after the shop’s Google Business Profile?"
+      },
+      {
+        "id": "3-27",
+        "type": "S",
+        "fr": "Est-ce que la personne qui gère les avis Google est disponible ?",
+        "en": "Is the person who handles Google reviews available?"
+      },
+      {
+        "id": "3-28",
+        "type": "S",
+        "fr": "Au salon, vous pouvez proposer la carte à la fin du rendez-vous.",
+        "en": "At the salon, you can offer the card at the end of the appointment."
+      },
+      {
+        "id": "3-29",
+        "type": "S",
+        "fr": "À la boulangerie, la carte peut rester près de la caisse.",
+        "en": "At the bakery, the card can stay near the checkout."
+      },
+      {
+        "id": "3-30",
+        "type": "S",
+        "fr": "Comment invitez-vous vos clients à laisser un avis aujourd’hui ?",
+        "en": "How do you currently invite customers to leave a review?"
+      },
+      {
+        "id": "3-31",
+        "type": "S",
+        "fr": "Est-ce que votre équipe demande déjà des avis ?",
+        "en": "Does your team already ask for reviews?"
+      },
+      {
+        "id": "3-32",
+        "type": "S",
+        "fr": "Vous pourriez poser la carte près de la caisse.",
+        "en": "You could put the card near the checkout."
+      },
+      {
+        "id": "3-33",
+        "type": "S",
+        "fr": "La responsable n’est pas là pour le moment.",
+        "en": "The manager isn’t here at the moment."
+      },
+      {
+        "id": "3-34",
+        "type": "R",
+        "fr": "La responsable n’est pas là pour le moment.",
+        "en": "The manager isn’t here at the moment.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "3-35",
+        "type": "R",
+        "fr": "À quel moment puis-je repasser ?",
+        "en": "When can I come back?",
+        "role": "You"
+      },
+      {
+        "id": "3-36",
+        "type": "R",
+        "fr": "Elle est là demain matin.",
+        "en": "She’s here tomorrow morning.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "3-37",
+        "type": "R",
+        "fr": "Merci, je repasserai demain matin.",
+        "en": "Thank you, I’ll come back tomorrow morning.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Asking who handles something",
+      "notes": "Use the reflexive verb for being in charge of something, followed by the required preposition. In a longer question, a relative clause identifies the person you’re looking for.",
+      "examples": [
+        {
+          "fr": "Vous vous occupez de la fiche du magasin ?",
+          "en": "Do you manage the shop’s listing?"
+        },
+        {
+          "fr": "La personne qui gère les avis est-elle disponible ?",
+          "en": "Is the person who manages the reviews available?"
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "An employee says the manager is out. Find a good time to come back.",
+      "options": [
+        {
+          "fr": "À quel moment puis-je repasser ?",
+          "en": "When can I come back?"
+        },
+        {
+          "fr": "À quel moment ouvrez-vous aujourd’hui ?",
+          "en": "What time do you open today?"
+        },
+        {
+          "fr": "La fiche du magasin est-elle à jour ?",
+          "en": "Is the shop’s listing up to date?"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Ask when to return so you have a clear next step."
+    }
+  },
+  {
+    "title": "Numbers, prices and money",
+    "goal": "Quote a sample price and confirm what is included.",
+    "setting": "Retail shop",
+    "personality": "Price-sensitive",
+    "coach": "These are practice prices and terms. Listen for fifteen and fifty, then replace the examples with the prices, taxes, and terms you actually offer.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "4-1",
+        "type": "V",
+        "fr": "un euro",
+        "en": "one euro"
+      },
+      {
+        "id": "4-2",
+        "type": "V",
+        "fr": "un centime",
+        "en": "one cent"
+      },
+      {
+        "id": "4-3",
+        "type": "V",
+        "fr": "un prix unitaire",
+        "en": "a unit price"
+      },
+      {
+        "id": "4-4",
+        "type": "V",
+        "fr": "un montant",
+        "en": "an amount"
+      },
+      {
+        "id": "4-5",
+        "type": "V",
+        "fr": "cinquante",
+        "en": "fifty"
+      },
+      {
+        "id": "4-6",
+        "type": "V",
+        "fr": "vingt-cinq",
+        "en": "twenty-five"
+      },
+      {
+        "id": "4-7",
+        "type": "V",
+        "fr": "soixante",
+        "en": "sixty"
+      },
+      {
+        "id": "4-8",
+        "type": "V",
+        "fr": "quinze euros",
+        "en": "fifteen euros"
+      },
+      {
+        "id": "4-9",
+        "type": "V",
+        "fr": "vingt-cinq euros",
+        "en": "twenty-five euros"
+      },
+      {
+        "id": "4-10",
+        "type": "V",
+        "fr": "cinquante euros",
+        "en": "fifty euros"
+      },
+      {
+        "id": "4-11",
+        "type": "V",
+        "fr": "le prix à l’unité",
+        "en": "the price per unit"
+      },
+      {
+        "id": "4-12",
+        "type": "V",
+        "fr": "dix euros",
+        "en": "ten euros"
+      },
+      {
+        "id": "4-13",
+        "type": "V",
+        "fr": "vingt euros",
+        "en": "twenty euros"
+      },
+      {
+        "id": "4-14",
+        "type": "V",
+        "fr": "trente euros",
+        "en": "thirty euros"
+      },
+      {
+        "id": "4-15",
+        "type": "V",
+        "fr": "toutes taxes comprises",
+        "en": "including all taxes"
+      },
+      {
+        "id": "4-16",
+        "type": "V",
+        "fr": "hors taxes",
+        "en": "before tax"
+      },
+      {
+        "id": "4-17",
+        "type": "V",
+        "fr": "un lot",
+        "en": "a pack or bundle"
+      },
+      {
+        "id": "4-18",
+        "type": "P",
+        "fr": "Tout compris.",
+        "en": "All included."
+      },
+      {
+        "id": "4-19",
+        "type": "P",
+        "fr": "À l’unité.",
+        "en": "Per unit."
+      },
+      {
+        "id": "4-20",
+        "type": "P",
+        "fr": "Par lot de trois.",
+        "en": "In packs of three."
+      },
+      {
+        "id": "4-21",
+        "type": "P",
+        "fr": "Selon la quantité.",
+        "en": "Depending on the quantity."
+      },
+      {
+        "id": "4-22",
+        "type": "P",
+        "fr": "Je vois ce que vous voulez dire.",
+        "en": "I see what you mean."
+      },
+      {
+        "id": "4-23",
+        "type": "S",
+        "fr": "Le total est de trente euros.",
+        "en": "The total is thirty euros."
+      },
+      {
+        "id": "4-24",
+        "type": "S",
+        "fr": "Vous avez dit quinze ou cinquante euros ?",
+        "en": "Did you say fifteen or fifty euros?"
+      },
+      {
+        "id": "4-25",
+        "type": "S",
+        "fr": "Cette option coûte vingt-cinq euros.",
+        "en": "This option costs twenty-five euros."
+      },
+      {
+        "id": "4-26",
+        "type": "S",
+        "fr": "Le prix indiqué est de quinze euros, toutes taxes comprises.",
+        "en": "The listed price is fifteen euros including all taxes."
+      },
+      {
+        "id": "4-27",
+        "type": "S",
+        "fr": "Combien de cartes vous faudrait-il ?",
+        "en": "How many cards would you need?"
+      },
+      {
+        "id": "4-28",
+        "type": "S",
+        "fr": "Le devis précise le prix et les frais de livraison.",
+        "en": "The quote specifies the price and shipping charges."
+      },
+      {
+        "id": "4-29",
+        "type": "S",
+        "fr": "Vous aviez un budget en tête ?",
+        "en": "Did you have a budget in mind?"
+      },
+      {
+        "id": "4-30",
+        "type": "S",
+        "fr": "Vous pouvez commencer avec une seule carte.",
+        "en": "You can start with one card."
+      },
+      {
+        "id": "4-31",
+        "type": "S",
+        "fr": "Vous avez dit quinze ou cinquante ?",
+        "en": "Did you say fifteen or fifty?"
+      },
+      {
+        "id": "4-32",
+        "type": "S",
+        "fr": "Vous pouvez m’épeler le nom de votre boutique ?",
+        "en": "Can you spell out the name of your shop for me?"
+      },
+      {
+        "id": "4-33",
+        "type": "S",
+        "fr": "Une carte coûte quinze euros.",
+        "en": "One card costs fifteen euros."
+      },
+      {
+        "id": "4-34",
+        "type": "R",
+        "fr": "Combien ça coûte ?",
+        "en": "How much is it?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "4-35",
+        "type": "R",
+        "fr": "Une carte coûte quinze euros.",
+        "en": "One card costs fifteen euros.",
+        "role": "You"
+      },
+      {
+        "id": "4-36",
+        "type": "R",
+        "fr": "Et la configuration ?",
+        "en": "What about setup?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "4-37",
+        "type": "R",
+        "fr": "La configuration du lien est comprise dans le prix.",
+        "en": "Setting up the link is included in the price.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Matching price expressions to the subject",
+      "notes": "The verb meaning ‘cost’ agrees with the card or cards. The adjective meaning ‘included’ agrees with the included service. Practise speaking the amount as a complete phrase.",
+      "examples": [
+        {
+          "fr": "Une carte coûte quinze euros.",
+          "en": "One card costs fifteen euros."
+        },
+        {
+          "fr": "La configuration est comprise dans le prix.",
+          "en": "Setup is included in the price."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The practice offer includes link setup at no extra charge. How do you say that?",
+      "options": [
+        {
+          "fr": "Les frais de livraison sont indiqués séparément.",
+          "en": "Delivery fees are listed separately."
+        },
+        {
+          "fr": "Une carte coûte quinze euros.",
+          "en": "One card costs fifteen euros."
+        },
+        {
+          "fr": "La configuration du lien est comprise dans le prix.",
+          "en": "Link setup is included in the price."
+        }
+      ],
+      "correct": 2,
+      "explanation": "Say what the price includes, using the feminine form of ‘included’ to match setup."
+    }
+  },
+  {
+    "title": "Asking basic questions",
+    "goal": "Ask who is available and when you can come back.",
+    "setting": "Beauty salon",
+    "personality": "Busy",
+    "coach": "Ask one yes/no question and one open question. Repeat the open question with a quieter, less abrupt tone.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "5-1",
+        "type": "V",
+        "fr": "une question",
+        "en": "a question"
+      },
+      {
+        "id": "5-2",
+        "type": "V",
+        "fr": "une réponse",
+        "en": "an answer"
+      },
+      {
+        "id": "5-3",
+        "type": "V",
+        "fr": "un créneau",
+        "en": "a time slot"
+      },
+      {
+        "id": "5-4",
+        "type": "V",
+        "fr": "la disponibilité",
+        "en": "availability"
+      },
+      {
+        "id": "5-5",
+        "type": "V",
+        "fr": "la fermeture",
+        "en": "closing time"
+      },
+      {
+        "id": "5-6",
+        "type": "V",
+        "fr": "occupé",
+        "en": "busy"
+      },
+      {
+        "id": "5-7",
+        "type": "V",
+        "fr": "la caisse",
+        "en": "the checkout"
+      },
+      {
+        "id": "5-8",
+        "type": "V",
+        "fr": "cet après-midi",
+        "en": "this afternoon"
+      },
+      {
+        "id": "5-9",
+        "type": "V",
+        "fr": "vers quinze heures",
+        "en": "around 3 p.m."
+      },
+      {
+        "id": "5-10",
+        "type": "V",
+        "fr": "demain matin",
+        "en": "tomorrow morning"
+      },
+      {
+        "id": "5-11",
+        "type": "V",
+        "fr": "le responsable",
+        "en": "the manager"
+      },
+      {
+        "id": "5-12",
+        "type": "V",
+        "fr": "la responsable",
+        "en": "the manager or person in charge"
+      },
+      {
+        "id": "5-13",
+        "type": "V",
+        "fr": "la fiche Google",
+        "en": "the Google Business Profile"
+      },
+      {
+        "id": "5-14",
+        "type": "V",
+        "fr": "être disponible",
+        "en": "to be available"
+      },
+      {
+        "id": "5-15",
+        "type": "V",
+        "fr": "le gérant",
+        "en": "the owner-manager"
+      },
+      {
+        "id": "5-16",
+        "type": "V",
+        "fr": "la gérante",
+        "en": "the owner-manager"
+      },
+      {
+        "id": "5-17",
+        "type": "V",
+        "fr": "actuellement",
+        "en": "currently"
+      },
+      {
+        "id": "5-18",
+        "type": "P",
+        "fr": "Je comprends.",
+        "en": "I understand."
+      },
+      {
+        "id": "5-19",
+        "type": "P",
+        "fr": "Pas de souci.",
+        "en": "No problem."
+      },
+      {
+        "id": "5-20",
+        "type": "P",
+        "fr": "Quand ça vous arrange.",
+        "en": "Whenever suits you."
+      },
+      {
+        "id": "5-21",
+        "type": "P",
+        "fr": "À qui puis-je m’adresser ?",
+        "en": "Who can I speak to?"
+      },
+      {
+        "id": "5-22",
+        "type": "P",
+        "fr": "D’accord, merci.",
+        "en": "Okay, thank you."
+      },
+      {
+        "id": "5-23",
+        "type": "S",
+        "fr": "Quand préférez-vous que je repasse ?",
+        "en": "When would you prefer me to come back?"
+      },
+      {
+        "id": "5-24",
+        "type": "S",
+        "fr": "Qui s’occupe de la fiche du magasin ?",
+        "en": "Who manages the shop’s listing?"
+      },
+      {
+        "id": "5-25",
+        "type": "S",
+        "fr": "Est-ce que vous avez un moment aujourd’hui ?",
+        "en": "Do you have a moment today?"
+      },
+      {
+        "id": "5-26",
+        "type": "S",
+        "fr": "Est-ce que je tombe mal ?",
+        "en": "Is this a bad time?"
+      },
+      {
+        "id": "5-27",
+        "type": "S",
+        "fr": "Ça vous irait si je repassais cet après-midi ?",
+        "en": "Would it suit you if I came back this afternoon?"
+      },
+      {
+        "id": "5-28",
+        "type": "S",
+        "fr": "Vous vous occupez de la fiche Google du magasin ?",
+        "en": "Do you look after the shop’s Google Business Profile?"
+      },
+      {
+        "id": "5-29",
+        "type": "S",
+        "fr": "Est-ce que la personne qui gère les avis Google est disponible ?",
+        "en": "Is the person who handles Google reviews available?"
+      },
+      {
+        "id": "5-30",
+        "type": "S",
+        "fr": "Comment invitez-vous vos clients à laisser un avis aujourd’hui ?",
+        "en": "How do you currently invite customers to leave a review?"
+      },
+      {
+        "id": "5-31",
+        "type": "S",
+        "fr": "Est-ce que votre équipe demande déjà des avis ?",
+        "en": "Does your team already ask for reviews?"
+      },
+      {
+        "id": "5-32",
+        "type": "S",
+        "fr": "Je peux vous faire une démonstration rapide.",
+        "en": "I can give you a quick demo."
+      },
+      {
+        "id": "5-33",
+        "type": "S",
+        "fr": "Si ce n’est pas le bon moment, je peux repasser.",
+        "en": "If this isn’t a good time, I can come back."
+      },
+      {
+        "id": "5-34",
+        "type": "R",
+        "fr": "Je suis occupée pour le moment.",
+        "en": "I’m busy at the moment.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "5-35",
+        "type": "R",
+        "fr": "Je comprends. Ça vous irait si je repassais cet après-midi ?",
+        "en": "I understand. Would it suit you if I came back this afternoon?",
+        "role": "You"
+      },
+      {
+        "id": "5-36",
+        "type": "R",
+        "fr": "Oui, vers quinze heures.",
+        "en": "Yes, around 3 p.m.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "5-37",
+        "type": "R",
+        "fr": "Très bien, à tout à l’heure.",
+        "en": "Great, see you later.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Open questions in a shop",
+      "notes": "Put the question word first when you need a person, a time, or a method. For a casual yes/no question, keep the same sentence order and raise your voice at the end.",
+      "examples": [
+        {
+          "fr": "Qui s’occupe de la fiche du magasin ?",
+          "en": "Who manages the shop’s listing?"
+        },
+        {
+          "fr": "Quand préférez-vous que je repasse ?",
+          "en": "When would you prefer me to come back?"
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The owner is busy. Offer to return this afternoon.",
+      "options": [
+        {
+          "fr": "Vous avez le temps de faire un essai maintenant ?",
+          "en": "Do you have time to try it now?"
+        },
+        {
+          "fr": "Vous préférez que je revienne demain matin ?",
+          "en": "Would you prefer I return tomorrow morning?"
+        },
+        {
+          "fr": "Ça vous irait si je repassais cet après-midi ?",
+          "en": "Would it suit you if I came back this afternoon?"
+        }
+      ],
+      "correct": 2,
+      "explanation": "The conditional lets the owner choose whether this afternoon works."
+    }
+  },
+  {
+    "title": "Understanding common French responses",
+    "goal": "Recognize agreement, a delay, and a polite refusal.",
+    "setting": "Mini-market",
+    "personality": "Uninterested",
+    "coach": "Listen to each shopkeeper line before reading the translation. Say one polite reply to a refusal and another to a delay.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "6-1",
+        "type": "V",
+        "fr": "un refus",
+        "en": "a refusal"
+      },
+      {
+        "id": "6-2",
+        "type": "V",
+        "fr": "un accord",
+        "en": "an agreement"
+      },
+      {
+        "id": "6-3",
+        "type": "V",
+        "fr": "une hésitation",
+        "en": "hesitation"
+      },
+      {
+        "id": "6-4",
+        "type": "V",
+        "fr": "une réponse rapide",
+        "en": "a quick reply"
+      },
+      {
+        "id": "6-5",
+        "type": "V",
+        "fr": "un empêchement",
+        "en": "something that prevents someone from being available"
+      },
+      {
+        "id": "6-6",
+        "type": "V",
+        "fr": "un rappel",
+        "en": "a callback or reminder"
+      },
+      {
+        "id": "6-7",
+        "type": "V",
+        "fr": "y réfléchir",
+        "en": "to think about it"
+      },
+      {
+        "id": "6-8",
+        "type": "V",
+        "fr": "un récapitulatif",
+        "en": "a summary"
+      },
+      {
+        "id": "6-9",
+        "type": "V",
+        "fr": "reprendre contact",
+        "en": "to get back in touch"
+      },
+      {
+        "id": "6-10",
+        "type": "V",
+        "fr": "le temps de réfléchir",
+        "en": "time to think things over"
+      },
+      {
+        "id": "6-11",
+        "type": "V",
+        "fr": "occupé",
+        "en": "busy"
+      },
+      {
+        "id": "6-12",
+        "type": "V",
+        "fr": "la caisse",
+        "en": "the checkout"
+      },
+      {
+        "id": "6-13",
+        "type": "V",
+        "fr": "cet après-midi",
+        "en": "this afternoon"
+      },
+      {
+        "id": "6-14",
+        "type": "V",
+        "fr": "vers quinze heures",
+        "en": "around 3 p.m."
+      },
+      {
+        "id": "6-15",
+        "type": "V",
+        "fr": "demain matin",
+        "en": "tomorrow morning"
+      },
+      {
+        "id": "6-16",
+        "type": "V",
+        "fr": "une étape",
+        "en": "a step"
+      },
+      {
+        "id": "6-17",
+        "type": "V",
+        "fr": "le nom du magasin",
+        "en": "the shop’s name"
+      },
+      {
+        "id": "6-18",
+        "type": "P",
+        "fr": "Prenez le temps d’y réfléchir.",
+        "en": "Take some time to think about it."
+      },
+      {
+        "id": "6-19",
+        "type": "P",
+        "fr": "Merci pour votre temps.",
+        "en": "Thank you for your time."
+      },
+      {
+        "id": "6-20",
+        "type": "P",
+        "fr": "Je comprends.",
+        "en": "I understand."
+      },
+      {
+        "id": "6-21",
+        "type": "P",
+        "fr": "Pas de souci.",
+        "en": "No problem."
+      },
+      {
+        "id": "6-22",
+        "type": "P",
+        "fr": "Quand ça vous arrange.",
+        "en": "Whenever suits you."
+      },
+      {
+        "id": "6-23",
+        "type": "S",
+        "fr": "Je n’ai pas le temps pour le moment.",
+        "en": "I don’t have time right now."
+      },
+      {
+        "id": "6-24",
+        "type": "S",
+        "fr": "Je ne suis pas intéressé, merci.",
+        "en": "I’m not interested, thank you."
+      },
+      {
+        "id": "6-25",
+        "type": "S",
+        "fr": "Oui, allez-y, je vous écoute.",
+        "en": "Yes, go ahead, I’m listening."
+      },
+      {
+        "id": "6-26",
+        "type": "S",
+        "fr": "Il faudrait revenir demain.",
+        "en": "You’d need to come back tomorrow."
+      },
+      {
+        "id": "6-27",
+        "type": "S",
+        "fr": "Souhaitez-vous que je vous laisse mes coordonnées ?",
+        "en": "Would you like me to leave my contact details?"
+      },
+      {
+        "id": "6-28",
+        "type": "S",
+        "fr": "Est-ce que je peux reprendre contact la semaine prochaine ?",
+        "en": "May I get back in touch next week?"
+      },
+      {
+        "id": "6-29",
+        "type": "S",
+        "fr": "Est-ce que je tombe mal ?",
+        "en": "Is this a bad time?"
+      },
+      {
+        "id": "6-30",
+        "type": "S",
+        "fr": "Ça vous irait si je repassais cet après-midi ?",
+        "en": "Would it suit you if I came back this afternoon?"
+      },
+      {
+        "id": "6-31",
+        "type": "S",
+        "fr": "Le client accède directement au formulaire d’avis.",
+        "en": "The customer goes straight to the review form."
+      },
+      {
+        "id": "6-32",
+        "type": "S",
+        "fr": "Il n’a pas besoin de chercher le nom du magasin.",
+        "en": "They don’t need to search for the shop’s name."
+      },
+      {
+        "id": "6-33",
+        "type": "S",
+        "fr": "Je suis vendeur indépendant.",
+        "en": "I’m an independent seller."
+      },
+      {
+        "id": "6-34",
+        "type": "R",
+        "fr": "Je ne suis pas intéressée, merci.",
+        "en": "I’m not interested, thank you.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "6-35",
+        "type": "R",
+        "fr": "Je comprends. Merci de m’avoir écouté.",
+        "en": "I understand. Thank you for listening.",
+        "role": "You"
+      },
+      {
+        "id": "6-36",
+        "type": "R",
+        "fr": "Vous pouvez laisser une carte de visite si vous voulez.",
+        "en": "You can leave a business card if you like.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "6-37",
+        "type": "R",
+        "fr": "Merci. Voici mes coordonnées.",
+        "en": "Thank you. Here are my contact details.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Recognizing negation and time signals",
+      "notes": "Listen for the negative marker after the verb. In everyday speech the first part of the negation can be quiet or omitted. A time expression can signal a delay rather than a refusal.",
+      "examples": [
+        {
+          "fr": "Je n’ai pas le temps pour le moment.",
+          "en": "I don’t have time right now."
+        },
+        {
+          "fr": "Je ne suis pas intéressé, merci.",
+          "en": "I’m not interested, thank you."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The owner says they are not interested. What is a polite response?",
+      "options": [
+        {
+          "fr": "Je comprends. Merci pour votre temps.",
+          "en": "I understand. Thank you for your time."
+        },
+        {
+          "fr": "Je peux vous expliquer les tarifs maintenant.",
+          "en": "I can explain the prices to you now."
+        },
+        {
+          "fr": "Vous pouvez commander par e-mail.",
+          "en": "You can order by email."
+        }
+      ],
+      "correct": 0,
+      "explanation": "Recognize the refusal and close politely."
+    }
+  },
+  {
+    "title": "Revision and practical conversation",
+    "goal": "Give a 20-second opener from memory.",
+    "setting": "Bookshop",
+    "personality": "Friendly",
+    "coach": "Review days 1–6. Do three runs: a welcoming owner, a busy owner and an employee who sends you to the manager. Keep each run under 30 seconds.",
+    "minutes": 45,
+    "items": [
+      {
+        "id": "7-1",
+        "type": "V",
+        "fr": "une répétition",
+        "en": "a rehearsal"
+      },
+      {
+        "id": "7-2",
+        "type": "V",
+        "fr": "une première visite",
+        "en": "a first visit"
+      },
+      {
+        "id": "7-3",
+        "type": "V",
+        "fr": "une prise de contact",
+        "en": "initial contact"
+      },
+      {
+        "id": "7-4",
+        "type": "V",
+        "fr": "une demande",
+        "en": "a request"
+      },
+      {
+        "id": "7-5",
+        "type": "V",
+        "fr": "un échange",
+        "en": "an exchange"
+      },
+      {
+        "id": "7-6",
+        "type": "V",
+        "fr": "une prochaine étape",
+        "en": "a next step"
+      },
+      {
+        "id": "7-7",
+        "type": "V",
+        "fr": "une démonstration",
+        "en": "a demonstration"
+      },
+      {
+        "id": "7-8",
+        "type": "V",
+        "fr": "un instant",
+        "en": "a moment"
+      },
+      {
+        "id": "7-9",
+        "type": "V",
+        "fr": "l’accueil",
+        "en": "the greeting or welcome"
+      },
+      {
+        "id": "7-10",
+        "type": "V",
+        "fr": "une présentation",
+        "en": "an introduction"
+      },
+      {
+        "id": "7-11",
+        "type": "V",
+        "fr": "un commerce",
+        "en": "a business or shop"
+      },
+      {
+        "id": "7-12",
+        "type": "V",
+        "fr": "une boutique",
+        "en": "a shop"
+      },
+      {
+        "id": "7-13",
+        "type": "V",
+        "fr": "une minute",
+        "en": "one minute"
+      },
+      {
+        "id": "7-14",
+        "type": "V",
+        "fr": "le bon moment",
+        "en": "a good time"
+      },
+      {
+        "id": "7-15",
+        "type": "V",
+        "fr": "madame",
+        "en": "madam or ma’am"
+      },
+      {
+        "id": "7-16",
+        "type": "V",
+        "fr": "monsieur",
+        "en": "sir"
+      },
+      {
+        "id": "7-17",
+        "type": "V",
+        "fr": "je m’appelle",
+        "en": "my name is"
+      },
+      {
+        "id": "7-18",
+        "type": "P",
+        "fr": "Si vous avez un instant.",
+        "en": "If you have a moment."
+      },
+      {
+        "id": "7-19",
+        "type": "P",
+        "fr": "Merci de m’avoir écouté.",
+        "en": "Thank you for listening."
+      },
+      {
+        "id": "7-20",
+        "type": "P",
+        "fr": "Bonjour !",
+        "en": "Hello!"
+      },
+      {
+        "id": "7-21",
+        "type": "P",
+        "fr": "Excusez-moi.",
+        "en": "Excuse me."
+      },
+      {
+        "id": "7-22",
+        "type": "P",
+        "fr": "Merci, bonne journée !",
+        "en": "Thank you, have a nice day!"
+      },
+      {
+        "id": "7-23",
+        "type": "S",
+        "fr": "Bonjour, je travaille avec les commerces du quartier.",
+        "en": "Hello, I work with shops in the neighborhood."
+      },
+      {
+        "id": "7-24",
+        "type": "S",
+        "fr": "Est-ce que vous êtes la personne qui gère les avis ?",
+        "en": "Are you the person who manages reviews?"
+      },
+      {
+        "id": "7-25",
+        "type": "S",
+        "fr": "Très bien, je repasserai quand vous serez disponible.",
+        "en": "All right, I’ll come back when you’re free."
+      },
+      {
+        "id": "7-26",
+        "type": "S",
+        "fr": "Je peux vous faire une démonstration rapide.",
+        "en": "I can give you a quick demo."
+      },
+      {
+        "id": "7-27",
+        "type": "S",
+        "fr": "Si ce n’est pas le bon moment, je peux repasser.",
+        "en": "If this isn’t a good time, I can come back."
+      },
+      {
+        "id": "7-28",
+        "type": "S",
+        "fr": "Vous avez une minute ?",
+        "en": "Do you have a minute?"
+      },
+      {
+        "id": "7-29",
+        "type": "S",
+        "fr": "Est-ce que je peux vous parler un instant ?",
+        "en": "May I speak with you for a moment?"
+      },
+      {
+        "id": "7-30",
+        "type": "S",
+        "fr": "Bonjour Madame, je peux vous parler un instant ?",
+        "en": "Hello, ma’am, may I speak with you for a moment?"
+      },
+      {
+        "id": "7-31",
+        "type": "S",
+        "fr": "Bonjour, je m’appelle Manoj.",
+        "en": "Hello, my name is Manoj."
+      },
+      {
+        "id": "7-32",
+        "type": "S",
+        "fr": "Je propose des cartes pour les avis Google.",
+        "en": "I offer cards for Google reviews."
+      },
+      {
+        "id": "7-33",
+        "type": "S",
+        "fr": "Vous vous occupez de la fiche Google du magasin ?",
+        "en": "Do you look after the shop’s Google Business Profile?"
+      },
+      {
+        "id": "7-34",
+        "type": "R",
+        "fr": "Bonjour. Qu’est-ce que vous proposez ?",
+        "en": "Hello. What are you offering?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "7-35",
+        "type": "R",
+        "fr": "Je propose une carte qui facilite l’accès au formulaire d’avis Google.",
+        "en": "I offer a card that makes the Google review form easier to access.",
+        "role": "You"
+      },
+      {
+        "id": "7-36",
+        "type": "R",
+        "fr": "Vous pouvez me montrer ?",
+        "en": "Can you show me?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "7-37",
+        "type": "R",
+        "fr": "Bien sûr. Je peux vous faire une démonstration rapide.",
+        "en": "Of course. I can give you a quick demo.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Offering a next step with a modal verb",
+      "notes": "Conjugate the verb meaning ‘can’ for the speaker and keep the action verb in its infinitive form. Use the same structure to offer a demo or to offer to return later.",
+      "examples": [
+        {
+          "fr": "Je peux vous faire une démonstration rapide.",
+          "en": "I can give you a quick demonstration."
+        },
+        {
+          "fr": "Je peux repasser à un autre moment.",
+          "en": "I can come back at another time."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The owner has time and asks to see how the card works.",
+      "options": [
+        {
+          "fr": "Si ce n’est pas le bon moment, je peux repasser.",
+          "en": "If now isn’t a good time, I can come back."
+        },
+        {
+          "fr": "Je peux vous laisser mes coordonnées.",
+          "en": "I can leave you my contact details."
+        },
+        {
+          "fr": "Bien sûr, je peux vous faire une démonstration rapide.",
+          "en": "Of course, I can give you a quick demonstration."
+        }
+      ],
+      "correct": 2,
+      "explanation": "Accept the invitation and move directly to the demonstration."
+    }
+  }
+]

@@ -1,0 +1,1885 @@
+[
+  {
+    "title": "Approaching a shop owner",
+    "goal": "Approach a shop owner with a short introduction and check the timing.",
+    "setting": "Local café",
+    "personality": "Busy",
+    "coach": "Speak your opener in two breaths. Try again with a busy owner and offer a quieter time.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "15-1",
+        "type": "V",
+        "fr": "une arrivée",
+        "en": "an arrival"
+      },
+      {
+        "id": "15-2",
+        "type": "V",
+        "fr": "une personne disponible",
+        "en": "someone who is available"
+      },
+      {
+        "id": "15-3",
+        "type": "V",
+        "fr": "une heure creuse",
+        "en": "a quiet time"
+      },
+      {
+        "id": "15-4",
+        "type": "V",
+        "fr": "un service",
+        "en": "a service period"
+      },
+      {
+        "id": "15-5",
+        "type": "V",
+        "fr": "un motif de visite",
+        "en": "a reason for visiting"
+      },
+      {
+        "id": "15-6",
+        "type": "V",
+        "fr": "une courte présentation",
+        "en": "a brief introduction"
+      },
+      {
+        "id": "15-7",
+        "type": "V",
+        "fr": "un commerce",
+        "en": "a business or shop"
+      },
+      {
+        "id": "15-8",
+        "type": "V",
+        "fr": "une boutique",
+        "en": "a shop"
+      },
+      {
+        "id": "15-9",
+        "type": "V",
+        "fr": "une minute",
+        "en": "one minute"
+      },
+      {
+        "id": "15-10",
+        "type": "V",
+        "fr": "le bon moment",
+        "en": "a good time"
+      },
+      {
+        "id": "15-11",
+        "type": "V",
+        "fr": "madame",
+        "en": "madam or ma’am"
+      },
+      {
+        "id": "15-12",
+        "type": "V",
+        "fr": "monsieur",
+        "en": "sir"
+      },
+      {
+        "id": "15-13",
+        "type": "V",
+        "fr": "je m’appelle",
+        "en": "my name is"
+      },
+      {
+        "id": "15-14",
+        "type": "V",
+        "fr": "je propose",
+        "en": "I offer"
+      },
+      {
+        "id": "15-15",
+        "type": "V",
+        "fr": "une carte",
+        "en": "a card"
+      },
+      {
+        "id": "15-16",
+        "type": "V",
+        "fr": "un avis",
+        "en": "a review"
+      },
+      {
+        "id": "15-17",
+        "type": "V",
+        "fr": "une démonstration",
+        "en": "a demonstration"
+      },
+      {
+        "id": "15-18",
+        "type": "P",
+        "fr": "Bonjour !",
+        "en": "Hello!"
+      },
+      {
+        "id": "15-19",
+        "type": "P",
+        "fr": "Excusez-moi.",
+        "en": "Excuse me."
+      },
+      {
+        "id": "15-20",
+        "type": "P",
+        "fr": "Merci, bonne journée !",
+        "en": "Thank you, have a nice day!"
+      },
+      {
+        "id": "15-21",
+        "type": "P",
+        "fr": "Bonsoir !",
+        "en": "Good evening!"
+      },
+      {
+        "id": "15-22",
+        "type": "P",
+        "fr": "Au revoir !",
+        "en": "Goodbye!"
+      },
+      {
+        "id": "15-23",
+        "type": "S",
+        "fr": "Bonjour, je peux vous dire en quelques mots pourquoi je passe ?",
+        "en": "Hello, may I briefly explain why I stopped by?"
+      },
+      {
+        "id": "15-24",
+        "type": "S",
+        "fr": "Je peux attendre la fin du service.",
+        "en": "I can wait until service is over."
+      },
+      {
+        "id": "15-25",
+        "type": "S",
+        "fr": "Quel serait le meilleur moment pour vous parler ?",
+        "en": "When would be the best time to speak with you?"
+      },
+      {
+        "id": "15-26",
+        "type": "S",
+        "fr": "Vous avez une minute ?",
+        "en": "Do you have a minute?"
+      },
+      {
+        "id": "15-27",
+        "type": "S",
+        "fr": "Est-ce que je peux vous parler un instant ?",
+        "en": "May I speak with you for a moment?"
+      },
+      {
+        "id": "15-28",
+        "type": "S",
+        "fr": "Bonjour Madame, je peux vous parler un instant ?",
+        "en": "Hello, ma’am, may I speak with you for a moment?"
+      },
+      {
+        "id": "15-29",
+        "type": "S",
+        "fr": "Bonjour, je m’appelle Manoj.",
+        "en": "Hello, my name is Manoj."
+      },
+      {
+        "id": "15-30",
+        "type": "S",
+        "fr": "Je propose des cartes pour les avis Google.",
+        "en": "I offer cards for Google reviews."
+      },
+      {
+        "id": "15-31",
+        "type": "S",
+        "fr": "Je peux vous faire une démonstration rapide.",
+        "en": "I can give you a quick demo."
+      },
+      {
+        "id": "15-32",
+        "type": "S",
+        "fr": "Si ce n’est pas le bon moment, je peux repasser.",
+        "en": "If this isn’t a good time, I can come back."
+      },
+      {
+        "id": "15-33",
+        "type": "S",
+        "fr": "Est-ce que je tombe mal ?",
+        "en": "Is this a bad time?"
+      },
+      {
+        "id": "15-34",
+        "type": "R",
+        "fr": "Bonjour. Nous sommes en plein service.",
+        "en": "Hello. We’re in the middle of service.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "15-35",
+        "type": "R",
+        "fr": "Je comprends. Je passe pour vous montrer une carte d’avis.",
+        "en": "I understand. I’m stopping by to show you a review card.",
+        "role": "You"
+      },
+      {
+        "id": "15-36",
+        "type": "R",
+        "fr": "Je serai plus disponible après quinze heures.",
+        "en": "I’ll be freer after three o’clock.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "15-37",
+        "type": "R",
+        "fr": "Très bien, je repasse après quinze heures.",
+        "en": "Great, I’ll come back after three.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Linking an opener to a reason",
+      "notes": "A short purpose clause after the expression for coming in gives the owner a reason to listen. Use a modal to offer to come back if they’re busy.",
+      "examples": [
+        {
+          "fr": "Je passe pour vous montrer une carte d’avis.",
+          "en": "I’m stopping by to show you a review card."
+        },
+        {
+          "fr": "Je peux revenir après le service.",
+          "en": "I can come back after service."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "You arrive during the café’s lunch service. What do you say?",
+      "options": [
+        {
+          "fr": "Je peux revenir après le service, si cela vous convient.",
+          "en": "I can come back after service, if that works for you."
+        },
+        {
+          "fr": "Je peux vous montrer cinq modèles tout de suite.",
+          "en": "I can show you five designs right now."
+        },
+        {
+          "fr": "Pouvez-vous signer le devis maintenant ?",
+          "en": "Can you sign the quote now?"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Respect the service period and offer a time that suits the owner."
+    }
+  },
+  {
+    "title": "Asking to speak to the manager",
+    "goal": "Find the decision-maker and arrange the next contact.",
+    "setting": "Supermarket",
+    "personality": "Busy",
+    "coach": "Repeat the day the employee suggests, thank them, and confirm whether you should return or leave contact details.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "16-1",
+        "type": "V",
+        "fr": "un gérant",
+        "en": "a manager"
+      },
+      {
+        "id": "16-2",
+        "type": "V",
+        "fr": "une gérante",
+        "en": "a female manager"
+      },
+      {
+        "id": "16-3",
+        "type": "V",
+        "fr": "une adjointe",
+        "en": "an assistant manager"
+      },
+      {
+        "id": "16-4",
+        "type": "V",
+        "fr": "le service clientèle",
+        "en": "customer service"
+      },
+      {
+        "id": "16-5",
+        "type": "V",
+        "fr": "un rendez-vous",
+        "en": "an appointment"
+      },
+      {
+        "id": "16-6",
+        "type": "V",
+        "fr": "une permanence",
+        "en": "a staffed time slot"
+      },
+      {
+        "id": "16-7",
+        "type": "V",
+        "fr": "le responsable",
+        "en": "the manager or person in charge"
+      },
+      {
+        "id": "16-8",
+        "type": "V",
+        "fr": "la responsable",
+        "en": "the manager or person in charge"
+      },
+      {
+        "id": "16-9",
+        "type": "V",
+        "fr": "la fiche Google",
+        "en": "the Google Business Profile"
+      },
+      {
+        "id": "16-10",
+        "type": "V",
+        "fr": "être disponible",
+        "en": "to be available"
+      },
+      {
+        "id": "16-11",
+        "type": "V",
+        "fr": "le gérant",
+        "en": "the owner-manager"
+      },
+      {
+        "id": "16-12",
+        "type": "V",
+        "fr": "la gérante",
+        "en": "the owner-manager"
+      },
+      {
+        "id": "16-13",
+        "type": "V",
+        "fr": "le lien d’avis",
+        "en": "the review link"
+      },
+      {
+        "id": "16-14",
+        "type": "V",
+        "fr": "un délai",
+        "en": "a lead time"
+      },
+      {
+        "id": "16-15",
+        "type": "V",
+        "fr": "la livraison",
+        "en": "delivery"
+      },
+      {
+        "id": "16-16",
+        "type": "V",
+        "fr": "la configuration",
+        "en": "setup or configuration"
+      },
+      {
+        "id": "16-17",
+        "type": "V",
+        "fr": "le nom de l’établissement",
+        "en": "the name of the business"
+      },
+      {
+        "id": "16-18",
+        "type": "P",
+        "fr": "À qui puis-je m’adresser ?",
+        "en": "Who can I speak to?"
+      },
+      {
+        "id": "16-19",
+        "type": "P",
+        "fr": "D’accord, merci.",
+        "en": "Okay, thank you."
+      },
+      {
+        "id": "16-20",
+        "type": "P",
+        "fr": "Avec votre accord.",
+        "en": "With your permission."
+      },
+      {
+        "id": "16-21",
+        "type": "P",
+        "fr": "Avant la livraison.",
+        "en": "Before delivery."
+      },
+      {
+        "id": "16-22",
+        "type": "P",
+        "fr": "Je comprends.",
+        "en": "I understand."
+      },
+      {
+        "id": "16-23",
+        "type": "S",
+        "fr": "La personne responsable du magasin est-elle sur place ?",
+        "en": "Is the person in charge of the shop here?"
+      },
+      {
+        "id": "16-24",
+        "type": "S",
+        "fr": "Pouvez-vous me dire quand le gérant sera disponible ?",
+        "en": "Could you tell me when the manager will be available?"
+      },
+      {
+        "id": "16-25",
+        "type": "S",
+        "fr": "Je peux lui laisser mes coordonnées.",
+        "en": "I can leave them my contact details."
+      },
+      {
+        "id": "16-26",
+        "type": "S",
+        "fr": "Vous vous occupez de la fiche Google du magasin ?",
+        "en": "Do you look after the shop’s Google Business Profile?"
+      },
+      {
+        "id": "16-27",
+        "type": "S",
+        "fr": "Est-ce que la personne qui gère les avis Google est disponible ?",
+        "en": "Is the person who handles Google reviews available?"
+      },
+      {
+        "id": "16-28",
+        "type": "S",
+        "fr": "Pouvez-vous me partager le lien d’avis de votre fiche Google ?",
+        "en": "Can you share the review link from your Google Business Profile?"
+      },
+      {
+        "id": "16-29",
+        "type": "S",
+        "fr": "On vérifiera ensemble que la carte ouvre la bonne fiche.",
+        "en": "We’ll verify together that the card opens the correct business profile."
+      },
+      {
+        "id": "16-30",
+        "type": "S",
+        "fr": "Je vous confirmerai le délai une fois le modèle validé.",
+        "en": "I’ll confirm the lead time once the design is approved."
+      },
+      {
+        "id": "16-31",
+        "type": "S",
+        "fr": "Est-ce que je tombe mal ?",
+        "en": "Is this a bad time?"
+      },
+      {
+        "id": "16-32",
+        "type": "S",
+        "fr": "Ça vous irait si je repassais cet après-midi ?",
+        "en": "Would it suit you if I came back this afternoon?"
+      },
+      {
+        "id": "16-33",
+        "type": "S",
+        "fr": "Comme convenu, je vous envoie le devis pour une carte d’avis Google.",
+        "en": "As agreed, I’m sending you the quote for one Google review card."
+      },
+      {
+        "id": "16-34",
+        "type": "R",
+        "fr": "Le directeur est en réunion pour le moment.",
+        "en": "The manager is in a meeting right now.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "16-35",
+        "type": "R",
+        "fr": "Pouvez-vous me dire quand il sera disponible ?",
+        "en": "Could you tell me when he will be available?",
+        "role": "You"
+      },
+      {
+        "id": "16-36",
+        "type": "R",
+        "fr": "Il sera là jeudi matin.",
+        "en": "He’ll be here Thursday morning.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "16-37",
+        "type": "R",
+        "fr": "Merci. Je repasserai jeudi matin.",
+        "en": "Thank you. I’ll come back Thursday morning.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Indirect questions about the manager",
+      "notes": "After a polite request for information, put the subject before the verb in the embedded question. Compare the direct and embedded question patterns in the examples.",
+      "examples": [
+        {
+          "fr": "Quand le gérant sera-t-il disponible ?",
+          "en": "When will the manager be available?"
+        },
+        {
+          "fr": "Pouvez-vous me dire quand le gérant sera disponible ?",
+          "en": "Could you tell me when the manager will be available?"
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "An employee tells you the manager is in a meeting. Ask when to return.",
+      "options": [
+        {
+          "fr": "Qui s’occupe de la livraison ?",
+          "en": "Who handles delivery?"
+        },
+        {
+          "fr": "Pouvez-vous me dire quand le gérant sera disponible ?",
+          "en": "Could you tell me when the manager will be available?"
+        },
+        {
+          "fr": "Préférez-vous payer par virement ?",
+          "en": "Would you prefer to pay by bank transfer?"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Ask the employee for a useful time to reach the manager."
+    }
+  },
+  {
+    "title": "Understanding business needs",
+    "goal": "Find out how the shop currently asks for reviews.",
+    "setting": "Beauty salon",
+    "personality": "Curious",
+    "coach": "Ask one open question and one follow-up. Say your answer only after repeating back the need you heard.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "17-1",
+        "type": "V",
+        "fr": "un besoin",
+        "en": "a need"
+      },
+      {
+        "id": "17-2",
+        "type": "V",
+        "fr": "une équipe",
+        "en": "a team"
+      },
+      {
+        "id": "17-3",
+        "type": "V",
+        "fr": "une méthode",
+        "en": "a method"
+      },
+      {
+        "id": "17-4",
+        "type": "V",
+        "fr": "un objectif",
+        "en": "a goal"
+      },
+      {
+        "id": "17-5",
+        "type": "V",
+        "fr": "une difficulté",
+        "en": "a difficulty"
+      },
+      {
+        "id": "17-6",
+        "type": "V",
+        "fr": "actuellement",
+        "en": "currently"
+      },
+      {
+        "id": "17-7",
+        "type": "V",
+        "fr": "un reçu",
+        "en": "a receipt"
+      },
+      {
+        "id": "17-8",
+        "type": "V",
+        "fr": "un affichage",
+        "en": "a sign or display"
+      },
+      {
+        "id": "17-9",
+        "type": "V",
+        "fr": "une habitude",
+        "en": "a habit"
+      },
+      {
+        "id": "17-10",
+        "type": "V",
+        "fr": "depuis combien de temps",
+        "en": "for how long"
+      },
+      {
+        "id": "17-11",
+        "type": "V",
+        "fr": "le budget",
+        "en": "the budget"
+      },
+      {
+        "id": "17-12",
+        "type": "V",
+        "fr": "hésiter",
+        "en": "to hesitate"
+      },
+      {
+        "id": "17-13",
+        "type": "V",
+        "fr": "déjà",
+        "en": "already"
+      },
+      {
+        "id": "17-14",
+        "type": "V",
+        "fr": "un support physique",
+        "en": "a physical display or format"
+      },
+      {
+        "id": "17-15",
+        "type": "V",
+        "fr": "un autocollant",
+        "en": "a sticker"
+      },
+      {
+        "id": "17-16",
+        "type": "V",
+        "fr": "en complément",
+        "en": "as a supplement"
+      },
+      {
+        "id": "17-17",
+        "type": "V",
+        "fr": "le comptoir",
+        "en": "the counter"
+      },
+      {
+        "id": "17-18",
+        "type": "P",
+        "fr": "Comment ça se passe ?",
+        "en": "How does it work at the moment?"
+      },
+      {
+        "id": "17-19",
+        "type": "P",
+        "fr": "Si je comprends bien…",
+        "en": "If I understand correctly…"
+      },
+      {
+        "id": "17-20",
+        "type": "P",
+        "fr": "Je vois ce que vous voulez dire.",
+        "en": "I see what you mean."
+      },
+      {
+        "id": "17-21",
+        "type": "P",
+        "fr": "On peut en discuter.",
+        "en": "We can talk about it."
+      },
+      {
+        "id": "17-22",
+        "type": "P",
+        "fr": "Ça fonctionne bien ?",
+        "en": "Is it working well?"
+      },
+      {
+        "id": "17-23",
+        "type": "S",
+        "fr": "Comment recueillez-vous les retours de vos clients ?",
+        "en": "How do you collect customer feedback?"
+      },
+      {
+        "id": "17-24",
+        "type": "S",
+        "fr": "Qu’est-ce qui serait le plus simple pour votre équipe ?",
+        "en": "What would be simplest for your team?"
+      },
+      {
+        "id": "17-25",
+        "type": "S",
+        "fr": "Si je comprends bien, vous utilisez surtout vos reçus.",
+        "en": "If I understand correctly, you mainly use your receipts."
+      },
+      {
+        "id": "17-26",
+        "type": "S",
+        "fr": "Comment invitez-vous vos clients à laisser un avis aujourd’hui ?",
+        "en": "How do you currently invite customers to leave a review?"
+      },
+      {
+        "id": "17-27",
+        "type": "S",
+        "fr": "Est-ce que votre équipe demande déjà des avis ?",
+        "en": "Does your team already ask for reviews?"
+      },
+      {
+        "id": "17-28",
+        "type": "S",
+        "fr": "Vous aviez un budget en tête ?",
+        "en": "Did you have a budget in mind?"
+      },
+      {
+        "id": "17-29",
+        "type": "S",
+        "fr": "Vous pouvez commencer avec une seule carte.",
+        "en": "You can start with one card."
+      },
+      {
+        "id": "17-30",
+        "type": "S",
+        "fr": "Où avez-vous placé votre code QR ?",
+        "en": "Where have you put your QR code?"
+      },
+      {
+        "id": "17-31",
+        "type": "S",
+        "fr": "La carte peut compléter votre affichage, si vous avez besoin d’un support au comptoir.",
+        "en": "The card can supplement your sign if you need something at the counter."
+      },
+      {
+        "id": "17-32",
+        "type": "S",
+        "fr": "Vous pourriez poser la carte près de la caisse.",
+        "en": "You could put the card near the checkout."
+      },
+      {
+        "id": "17-33",
+        "type": "S",
+        "fr": "On a un lien sur nos reçus.",
+        "en": "We have a link on our receipts."
+      },
+      {
+        "id": "17-34",
+        "type": "R",
+        "fr": "On a un lien sur nos reçus.",
+        "en": "We have a link on our receipts.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "17-35",
+        "type": "R",
+        "fr": "À quel moment vous en parlez à vos clients ?",
+        "en": "When do you mention it to your customers?",
+        "role": "You"
+      },
+      {
+        "id": "17-36",
+        "type": "R",
+        "fr": "Seulement quand ils nous le demandent.",
+        "en": "Only when they ask us.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "17-37",
+        "type": "R",
+        "fr": "Je vois. La carte peut aussi servir de rappel au comptoir.",
+        "en": "I see. The card can also act as a reminder at the counter.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Asking open discovery questions",
+      "notes": "Put a question word first to ask about a method or moment. Inversion is useful in prepared questions. Keeping conversational word order also works in a shop visit.",
+      "examples": [
+        {
+          "fr": "Comment invitez-vous vos clients à laisser un avis ?",
+          "en": "How do you invite your customers to leave a review?"
+        },
+        {
+          "fr": "À quel moment vous en parlez à vos clients ?",
+          "en": "When do you mention it to your customers?"
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The shop says it already prints a link on its receipts. Ask when staff mention it.",
+      "options": [
+        {
+          "fr": "À quel moment vous en parlez à vos clients ?",
+          "en": "When do you mention it to your customers?"
+        },
+        {
+          "fr": "Quel mode de paiement vous convient ?",
+          "en": "Which payment method works for you?"
+        },
+        {
+          "fr": "Combien de cartes vous faudrait-il ?",
+          "en": "How many cards would you need?"
+        }
+      ],
+      "correct": 0,
+      "explanation": "This question uncovers how the existing link is used before you recommend anything."
+    }
+  },
+  {
+    "title": "Presenting your offer",
+    "goal": "Clarify how many cards they want and how payment works.",
+    "setting": "Retail shop",
+    "personality": "Interested but hesitant",
+    "coach": "Use an example bundle only for practice. Rehearse asking about quantity, confirming payment terms and offering a written quote.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "18-1",
+        "type": "V",
+        "fr": "une offre",
+        "en": "an offer"
+      },
+      {
+        "id": "18-2",
+        "type": "V",
+        "fr": "un devis écrit",
+        "en": "a written quote"
+      },
+      {
+        "id": "18-3",
+        "type": "V",
+        "fr": "une configuration",
+        "en": "a setup"
+      },
+      {
+        "id": "18-4",
+        "type": "V",
+        "fr": "une option",
+        "en": "an option"
+      },
+      {
+        "id": "18-5",
+        "type": "V",
+        "fr": "un tarif",
+        "en": "a rate"
+      },
+      {
+        "id": "18-6",
+        "type": "V",
+        "fr": "un paiement unique",
+        "en": "a one-time payment"
+      },
+      {
+        "id": "18-7",
+        "type": "V",
+        "fr": "un abonnement",
+        "en": "a subscription"
+      },
+      {
+        "id": "18-8",
+        "type": "V",
+        "fr": "un devis",
+        "en": "a quote"
+      },
+      {
+        "id": "18-9",
+        "type": "V",
+        "fr": "les frais de livraison",
+        "en": "shipping charges"
+      },
+      {
+        "id": "18-10",
+        "type": "V",
+        "fr": "un acompte",
+        "en": "a deposit"
+      },
+      {
+        "id": "18-11",
+        "type": "V",
+        "fr": "quinze euros",
+        "en": "fifteen euros"
+      },
+      {
+        "id": "18-12",
+        "type": "V",
+        "fr": "vingt-cinq euros",
+        "en": "twenty-five euros"
+      },
+      {
+        "id": "18-13",
+        "type": "V",
+        "fr": "cinquante euros",
+        "en": "fifty euros"
+      },
+      {
+        "id": "18-14",
+        "type": "V",
+        "fr": "le prix à l’unité",
+        "en": "the price per unit"
+      },
+      {
+        "id": "18-15",
+        "type": "V",
+        "fr": "dix euros",
+        "en": "ten euros"
+      },
+      {
+        "id": "18-16",
+        "type": "V",
+        "fr": "vingt euros",
+        "en": "twenty euros"
+      },
+      {
+        "id": "18-17",
+        "type": "V",
+        "fr": "trente euros",
+        "en": "thirty euros"
+      },
+      {
+        "id": "18-18",
+        "type": "P",
+        "fr": "Par lot de trois.",
+        "en": "In packs of three."
+      },
+      {
+        "id": "18-19",
+        "type": "P",
+        "fr": "Selon la quantité.",
+        "en": "Depending on the quantity."
+      },
+      {
+        "id": "18-20",
+        "type": "P",
+        "fr": "Tout compris.",
+        "en": "All included."
+      },
+      {
+        "id": "18-21",
+        "type": "P",
+        "fr": "À l’unité.",
+        "en": "Per unit."
+      },
+      {
+        "id": "18-22",
+        "type": "P",
+        "fr": "Avec votre logo.",
+        "en": "With your logo."
+      },
+      {
+        "id": "18-23",
+        "type": "S",
+        "fr": "L’offre comprend une carte et la configuration du lien.",
+        "en": "The offer includes one card and link setup."
+      },
+      {
+        "id": "18-24",
+        "type": "S",
+        "fr": "Je peux vous expliquer les options une par une.",
+        "en": "I can explain the options one at a time."
+      },
+      {
+        "id": "18-25",
+        "type": "S",
+        "fr": "Je vous envoie le détail de l’offre par e-mail.",
+        "en": "I’ll email you the details of the offer."
+      },
+      {
+        "id": "18-26",
+        "type": "S",
+        "fr": "Combien de cartes vous faudrait-il ?",
+        "en": "How many cards would you need?"
+      },
+      {
+        "id": "18-27",
+        "type": "S",
+        "fr": "Le devis précise le prix et les frais de livraison.",
+        "en": "The quote specifies the price and shipping charges."
+      },
+      {
+        "id": "18-28",
+        "type": "S",
+        "fr": "Le prix indiqué est de quinze euros, toutes taxes comprises.",
+        "en": "The listed price is fifteen euros including all taxes."
+      },
+      {
+        "id": "18-29",
+        "type": "S",
+        "fr": "Vous souhaitez ajouter votre logo sur la carte ?",
+        "en": "Would you like to add your logo to the card?"
+      },
+      {
+        "id": "18-30",
+        "type": "S",
+        "fr": "Si vos boutiques ont des fiches différentes, il faut vérifier le lien de chacune.",
+        "en": "If your shops have different profiles, we need to check each link."
+      },
+      {
+        "id": "18-31",
+        "type": "S",
+        "fr": "Je peux vous envoyer un aperçu avant de lancer la fabrication.",
+        "en": "I can send you a preview before production starts."
+      },
+      {
+        "id": "18-32",
+        "type": "S",
+        "fr": "Cette carte permet à vos clients de laisser un avis sur Google.",
+        "en": "This card lets your customers leave a review on Google."
+      },
+      {
+        "id": "18-33",
+        "type": "S",
+        "fr": "Elle ouvre le formulaire d’avis de votre établissement.",
+        "en": "It opens the review form for your business."
+      },
+      {
+        "id": "18-34",
+        "type": "R",
+        "fr": "Est-ce qu’il y a un abonnement ?",
+        "en": "Is there a subscription?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "18-35",
+        "type": "R",
+        "fr": "Pour cette offre, il s’agit d’un paiement unique.",
+        "en": "For this offer, it’s a one-time payment.",
+        "role": "You"
+      },
+      {
+        "id": "18-36",
+        "type": "R",
+        "fr": "Il nous en faudrait trois.",
+        "en": "We’d need three.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "18-37",
+        "type": "R",
+        "fr": "Je peux vous préparer un devis pour trois cartes.",
+        "en": "I can prepare a quote for three cards.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Asking about quantity and referring back to it",
+      "notes": "Put the quantity question before the noun. In the answer, the pronoun before the verb can stand for ‘of them’. Keep the number after the verb.",
+      "examples": [
+        {
+          "fr": "Combien de cartes vous faudrait-il ?",
+          "en": "How many cards would you need?"
+        },
+        {
+          "fr": "Il nous en faudrait trois.",
+          "en": "We would need three of them."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The shop needs three cards and wants to see the cost in writing.",
+      "options": [
+        {
+          "fr": "Je peux vous laisser un exemple pour la caisse.",
+          "en": "I can leave you a sample for the till."
+        },
+        {
+          "fr": "Je peux vous préparer un devis pour trois cartes.",
+          "en": "I can prepare a quote for three cards."
+        },
+        {
+          "fr": "Je peux vous confirmer une carte à quinze euros.",
+          "en": "I can confirm one card at fifteen euros."
+        }
+      ],
+      "correct": 1,
+      "explanation": "Offer a written quote for the quantity the owner asked for."
+    }
+  },
+  {
+    "title": "Discussing prices and discounts",
+    "goal": "Talk about the card price and explain a practice volume discount.",
+    "setting": "Gym",
+    "personality": "Price-sensitive",
+    "coach": "Say both the unit price and the total. Practice explaining a bundle discount in one sentence.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "19-1",
+        "type": "V",
+        "fr": "une remise commerciale",
+        "en": "a sales discount"
+      },
+      {
+        "id": "19-2",
+        "type": "V",
+        "fr": "une réduction",
+        "en": "a reduction"
+      },
+      {
+        "id": "19-3",
+        "type": "V",
+        "fr": "un tarif dégressif",
+        "en": "a volume discount"
+      },
+      {
+        "id": "19-4",
+        "type": "V",
+        "fr": "un budget",
+        "en": "a budget"
+      },
+      {
+        "id": "19-5",
+        "type": "V",
+        "fr": "une promotion",
+        "en": "a promotion"
+      },
+      {
+        "id": "19-6",
+        "type": "V",
+        "fr": "le budget",
+        "en": "the budget"
+      },
+      {
+        "id": "19-7",
+        "type": "V",
+        "fr": "hésiter",
+        "en": "to hesitate"
+      },
+      {
+        "id": "19-8",
+        "type": "V",
+        "fr": "quinze euros",
+        "en": "fifteen euros"
+      },
+      {
+        "id": "19-9",
+        "type": "V",
+        "fr": "vingt-cinq euros",
+        "en": "twenty-five euros"
+      },
+      {
+        "id": "19-10",
+        "type": "V",
+        "fr": "cinquante euros",
+        "en": "fifty euros"
+      },
+      {
+        "id": "19-11",
+        "type": "V",
+        "fr": "le prix à l’unité",
+        "en": "the price per unit"
+      },
+      {
+        "id": "19-12",
+        "type": "V",
+        "fr": "dix euros",
+        "en": "ten euros"
+      },
+      {
+        "id": "19-13",
+        "type": "V",
+        "fr": "vingt euros",
+        "en": "twenty euros"
+      },
+      {
+        "id": "19-14",
+        "type": "V",
+        "fr": "trente euros",
+        "en": "thirty euros"
+      },
+      {
+        "id": "19-15",
+        "type": "V",
+        "fr": "toutes taxes comprises",
+        "en": "including all taxes"
+      },
+      {
+        "id": "19-16",
+        "type": "V",
+        "fr": "hors taxes",
+        "en": "before tax"
+      },
+      {
+        "id": "19-17",
+        "type": "V",
+        "fr": "un lot",
+        "en": "a bundle"
+      },
+      {
+        "id": "19-18",
+        "type": "P",
+        "fr": "Je vois ce que vous voulez dire.",
+        "en": "I see what you mean."
+      },
+      {
+        "id": "19-19",
+        "type": "P",
+        "fr": "On peut en discuter.",
+        "en": "We can talk about it."
+      },
+      {
+        "id": "19-20",
+        "type": "P",
+        "fr": "Tout compris.",
+        "en": "All included."
+      },
+      {
+        "id": "19-21",
+        "type": "P",
+        "fr": "À l’unité.",
+        "en": "Per unit."
+      },
+      {
+        "id": "19-22",
+        "type": "P",
+        "fr": "Par lot de trois.",
+        "en": "In packs of three."
+      },
+      {
+        "id": "19-23",
+        "type": "S",
+        "fr": "Pour ce lot, je peux vous proposer un prix par carte moins élevé.",
+        "en": "For this bundle, I can offer you a lower price per card."
+      },
+      {
+        "id": "19-24",
+        "type": "S",
+        "fr": "La remise concerne le prix des cartes.",
+        "en": "The discount applies to the card price."
+      },
+      {
+        "id": "19-25",
+        "type": "S",
+        "fr": "Quel budget aviez-vous prévu pour les cartes ?",
+        "en": "What budget had you planned for the cards?"
+      },
+      {
+        "id": "19-26",
+        "type": "S",
+        "fr": "Vous aviez un budget en tête ?",
+        "en": "Did you have a budget in mind?"
+      },
+      {
+        "id": "19-27",
+        "type": "S",
+        "fr": "Vous pouvez commencer avec une seule carte.",
+        "en": "You can start with one card."
+      },
+      {
+        "id": "19-28",
+        "type": "S",
+        "fr": "Le prix indiqué est de quinze euros, toutes taxes comprises.",
+        "en": "The listed price is fifteen euros including all taxes."
+      },
+      {
+        "id": "19-29",
+        "type": "S",
+        "fr": "Combien de cartes vous faudrait-il ?",
+        "en": "How many cards would you need?"
+      },
+      {
+        "id": "19-30",
+        "type": "S",
+        "fr": "Le devis précise le prix et les frais de livraison.",
+        "en": "The quote specifies the price and shipping charges."
+      },
+      {
+        "id": "19-31",
+        "type": "S",
+        "fr": "Si vous voulez essayer, on peut commencer par une carte au comptoir.",
+        "en": "If you’d like to try it, we can start with one card at the counter."
+      },
+      {
+        "id": "19-32",
+        "type": "S",
+        "fr": "C’est un peu cher pour nous.",
+        "en": "It’s a bit expensive for us."
+      },
+      {
+        "id": "19-33",
+        "type": "S",
+        "fr": "Je comprends. Vous aviez un budget en tête ?",
+        "en": "I understand. Did you have a budget in mind?"
+      },
+      {
+        "id": "19-34",
+        "type": "R",
+        "fr": "Quinze euros la carte ? Et si j’en prends trois ?",
+        "en": "Fifteen euros per card? What if I take three?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "19-35",
+        "type": "R",
+        "fr": "Je peux vous préparer un devis avec un prix par carte moins élevé.",
+        "en": "I can prepare a quote with a lower price per card.",
+        "role": "You"
+      },
+      {
+        "id": "19-36",
+        "type": "R",
+        "fr": "La configuration est comprise ?",
+        "en": "Is setup included?",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "19-37",
+        "type": "R",
+        "fr": "Oui. Je préciserai le prix et la configuration dans le devis.",
+        "en": "Yes. I’ll specify the price and setup in the quote.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Pricing a bundle with a condition",
+      "notes": "Use a present-tense clause to describe a quantity and a conditional form to offer the corresponding price. Keep the discount tied to the sale of the cards. The figures here are practice prices.",
+      "examples": [
+        {
+          "fr": "Pour trois cartes, je peux vous proposer un tarif dégressif.",
+          "en": "For three cards, I can offer you a volume discount."
+        },
+        {
+          "fr": "Si vous en prenez trois, le prix unitaire serait plus bas.",
+          "en": "If you take three, the unit price would be lower."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "A gym is considering three cards and asks about a cheaper unit price.",
+      "options": [
+        {
+          "fr": "La remise dépendra du nombre d’avis positifs.",
+          "en": "The discount will depend on the number of positive reviews."
+        },
+        {
+          "fr": "Je peux vous préparer un devis avec un tarif pour trois cartes.",
+          "en": "I can prepare a quote with a rate for three cards."
+        },
+        {
+          "fr": "Je vous confirme une seule carte.",
+          "en": "I can confirm one card for you."
+        }
+      ],
+      "correct": 1,
+      "explanation": "Offer a sales quote for three cards. Keep prices independent of customer reviews."
+    }
+  },
+  {
+    "title": "Handling customer objections",
+    "goal": "Acknowledge the existing setup and check whether your card adds value.",
+    "setting": "Hair salon",
+    "personality": "Skeptical",
+    "coach": "Google offers a review link and QR code. Practice describing what your physical card adds for this shop, using features you actually provide.",
+    "minutes": 35,
+    "items": [
+      {
+        "id": "20-1",
+        "type": "V",
+        "fr": "une objection",
+        "en": "an objection"
+      },
+      {
+        "id": "20-2",
+        "type": "V",
+        "fr": "une crainte",
+        "en": "a concern"
+      },
+      {
+        "id": "20-3",
+        "type": "V",
+        "fr": "un doute",
+        "en": "a doubt"
+      },
+      {
+        "id": "20-4",
+        "type": "V",
+        "fr": "un support existant",
+        "en": "an existing display"
+      },
+      {
+        "id": "20-5",
+        "type": "V",
+        "fr": "un complément",
+        "en": "an addition"
+      },
+      {
+        "id": "20-6",
+        "type": "V",
+        "fr": "une demande d’explication",
+        "en": "a request for clarification"
+      },
+      {
+        "id": "20-7",
+        "type": "V",
+        "fr": "déjà",
+        "en": "already"
+      },
+      {
+        "id": "20-8",
+        "type": "V",
+        "fr": "un support physique",
+        "en": "a physical display or format"
+      },
+      {
+        "id": "20-9",
+        "type": "V",
+        "fr": "un autocollant",
+        "en": "a sticker"
+      },
+      {
+        "id": "20-10",
+        "type": "V",
+        "fr": "en complément",
+        "en": "as a supplement"
+      },
+      {
+        "id": "20-11",
+        "type": "V",
+        "fr": "un résultat",
+        "en": "a result"
+      },
+      {
+        "id": "20-12",
+        "type": "V",
+        "fr": "un produit indépendant",
+        "en": "an independent product"
+      },
+      {
+        "id": "20-13",
+        "type": "V",
+        "fr": "le nombre d’avis",
+        "en": "the number of reviews"
+      },
+      {
+        "id": "20-14",
+        "type": "V",
+        "fr": "le budget",
+        "en": "the budget"
+      },
+      {
+        "id": "20-15",
+        "type": "V",
+        "fr": "hésiter",
+        "en": "to hesitate"
+      },
+      {
+        "id": "20-16",
+        "type": "V",
+        "fr": "y réfléchir",
+        "en": "to think about it"
+      },
+      {
+        "id": "20-17",
+        "type": "V",
+        "fr": "un récapitulatif",
+        "en": "a summary"
+      },
+      {
+        "id": "20-18",
+        "type": "P",
+        "fr": "Ça fonctionne bien ?",
+        "en": "Is it working well?"
+      },
+      {
+        "id": "20-19",
+        "type": "P",
+        "fr": "Tout à fait.",
+        "en": "Absolutely."
+      },
+      {
+        "id": "20-20",
+        "type": "P",
+        "fr": "Ça dépend des clients.",
+        "en": "It depends on the customers."
+      },
+      {
+        "id": "20-21",
+        "type": "P",
+        "fr": "En toute transparence.",
+        "en": "To be fully transparent."
+      },
+      {
+        "id": "20-22",
+        "type": "P",
+        "fr": "Je vois ce que vous voulez dire.",
+        "en": "I see what you mean."
+      },
+      {
+        "id": "20-23",
+        "type": "S",
+        "fr": "Je comprends votre hésitation.",
+        "en": "I understand why you’re hesitant."
+      },
+      {
+        "id": "20-24",
+        "type": "S",
+        "fr": "Qu’est-ce qui vous fait hésiter exactement ?",
+        "en": "What exactly is making you hesitate?"
+      },
+      {
+        "id": "20-25",
+        "type": "S",
+        "fr": "Vous pouvez garder le code sur vos reçus et ajouter la carte au comptoir.",
+        "en": "You can keep the code on your receipts and add the card at the counter."
+      },
+      {
+        "id": "20-26",
+        "type": "S",
+        "fr": "Où avez-vous placé votre code QR ?",
+        "en": "Where have you put your QR code?"
+      },
+      {
+        "id": "20-27",
+        "type": "S",
+        "fr": "La carte peut compléter votre affichage, si vous avez besoin d’un support au comptoir.",
+        "en": "The card can supplement your sign if you need something at the counter."
+      },
+      {
+        "id": "20-28",
+        "type": "S",
+        "fr": "Je suis vendeur indépendant.",
+        "en": "I’m an independent seller."
+      },
+      {
+        "id": "20-29",
+        "type": "S",
+        "fr": "La carte facilite l’accès au formulaire, et chaque client décide s’il veut laisser un avis.",
+        "en": "The card makes the form easier to reach, and each customer decides whether to leave a review."
+      },
+      {
+        "id": "20-30",
+        "type": "S",
+        "fr": "Vous aviez un budget en tête ?",
+        "en": "Did you have a budget in mind?"
+      },
+      {
+        "id": "20-31",
+        "type": "S",
+        "fr": "Vous pouvez commencer avec une seule carte.",
+        "en": "You can start with one card."
+      },
+      {
+        "id": "20-32",
+        "type": "S",
+        "fr": "Souhaitez-vous que je vous laisse mes coordonnées ?",
+        "en": "Would you like me to leave my contact details?"
+      },
+      {
+        "id": "20-33",
+        "type": "S",
+        "fr": "Est-ce que je peux reprendre contact la semaine prochaine ?",
+        "en": "May I get back in touch next week?"
+      },
+      {
+        "id": "20-34",
+        "type": "R",
+        "fr": "On a déjà le code QR de Google.",
+        "en": "We already have Google’s QR code.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "20-35",
+        "type": "R",
+        "fr": "Très bien. Où avez-vous placé votre code QR ?",
+        "en": "Great. Where have you put it?",
+        "role": "You"
+      },
+      {
+        "id": "20-36",
+        "type": "R",
+        "fr": "Il est affiché près de l’entrée.",
+        "en": "It’s displayed near the entrance.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "20-37",
+        "type": "R",
+        "fr": "Si vous le souhaitez, la carte vous donne un deuxième point d’accès au comptoir.",
+        "en": "If you’d like, the card gives you a second access point at the counter.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Asking about a placement already in use",
+      "notes": "Use the past tense with the auxiliary for ‘have’ to ask where someone placed something. In the answer, an expression of place locates what is currently displayed.",
+      "examples": [
+        {
+          "fr": "Où avez-vous placé votre code QR ?",
+          "en": "Where did you put your QR code?"
+        },
+        {
+          "fr": "Il est affiché près de l’entrée.",
+          "en": "It’s displayed near the entrance."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The shop already has a QR code. Find out where it is before you suggest an addition.",
+      "options": [
+        {
+          "fr": "Combien coûte votre carte ?",
+          "en": "How much does your card cost?"
+        },
+        {
+          "fr": "Où avez-vous placé votre code QR ?",
+          "en": "Where did you put your QR code?"
+        },
+        {
+          "fr": "Vous souhaitez que je vous montre comment scanner le code ?",
+          "en": "Would you like me to show you how to scan the code?"
+        }
+      ],
+      "correct": 1,
+      "explanation": "Learn what the shop already has before explaining whether a counter card would add anything."
+    }
+  },
+  {
+    "title": "Complete sales role-play",
+    "goal": "Qualify the need, quote the price and answer one objection.",
+    "setting": "Hotel reception",
+    "personality": "Price-sensitive",
+    "coach": "Give yourself 90 seconds. Ask a discovery question, explain one relevant benefit, give the practice price and respond to a price or QR objection.",
+    "minutes": 45,
+    "items": [
+      {
+        "id": "21-1",
+        "type": "V",
+        "fr": "un entretien",
+        "en": "a meeting"
+      },
+      {
+        "id": "21-2",
+        "type": "V",
+        "fr": "une objection de prix",
+        "en": "a price objection"
+      },
+      {
+        "id": "21-3",
+        "type": "V",
+        "fr": "une décision",
+        "en": "a decision"
+      },
+      {
+        "id": "21-4",
+        "type": "V",
+        "fr": "une confirmation",
+        "en": "a confirmation"
+      },
+      {
+        "id": "21-5",
+        "type": "V",
+        "fr": "une proposition",
+        "en": "a proposal"
+      },
+      {
+        "id": "21-6",
+        "type": "V",
+        "fr": "un essai en boutique",
+        "en": "an in-store trial"
+      },
+      {
+        "id": "21-7",
+        "type": "V",
+        "fr": "un besoin",
+        "en": "a need"
+      },
+      {
+        "id": "21-8",
+        "type": "V",
+        "fr": "une offre",
+        "en": "an offer"
+      },
+      {
+        "id": "21-9",
+        "type": "V",
+        "fr": "un essai",
+        "en": "a trial"
+      },
+      {
+        "id": "21-10",
+        "type": "V",
+        "fr": "une question",
+        "en": "a question"
+      },
+      {
+        "id": "21-11",
+        "type": "V",
+        "fr": "actuellement",
+        "en": "currently"
+      },
+      {
+        "id": "21-12",
+        "type": "V",
+        "fr": "un reçu",
+        "en": "a receipt"
+      },
+      {
+        "id": "21-13",
+        "type": "V",
+        "fr": "un affichage",
+        "en": "a sign or display"
+      },
+      {
+        "id": "21-14",
+        "type": "V",
+        "fr": "une habitude",
+        "en": "a habit"
+      },
+      {
+        "id": "21-15",
+        "type": "V",
+        "fr": "depuis combien de temps",
+        "en": "for how long"
+      },
+      {
+        "id": "21-16",
+        "type": "V",
+        "fr": "quinze euros",
+        "en": "fifteen euros"
+      },
+      {
+        "id": "21-17",
+        "type": "V",
+        "fr": "vingt-cinq euros",
+        "en": "twenty-five euros"
+      },
+      {
+        "id": "21-18",
+        "type": "P",
+        "fr": "Pour commencer.",
+        "en": "To start with."
+      },
+      {
+        "id": "21-19",
+        "type": "P",
+        "fr": "En fonction de vos besoins.",
+        "en": "Depending on your needs."
+      },
+      {
+        "id": "21-20",
+        "type": "P",
+        "fr": "Comment ça se passe ?",
+        "en": "How does it work at the moment?"
+      },
+      {
+        "id": "21-21",
+        "type": "P",
+        "fr": "Si je comprends bien…",
+        "en": "If I understand correctly…"
+      },
+      {
+        "id": "21-22",
+        "type": "P",
+        "fr": "Tout compris.",
+        "en": "All included."
+      },
+      {
+        "id": "21-23",
+        "type": "S",
+        "fr": "Qu’utilisez-vous actuellement pour demander des avis ?",
+        "en": "What do you currently use to ask for reviews?"
+      },
+      {
+        "id": "21-24",
+        "type": "S",
+        "fr": "Je vous montre une solution qui peut compléter vos reçus.",
+        "en": "Let me show you something that can complement your receipts."
+      },
+      {
+        "id": "21-25",
+        "type": "S",
+        "fr": "Vous préférez commencer par une seule carte ?",
+        "en": "Would you prefer to start with just one card?"
+      },
+      {
+        "id": "21-26",
+        "type": "S",
+        "fr": "Si vous voulez essayer, on peut commencer par une carte au comptoir.",
+        "en": "If you’d like to try it, we can start with one card at the counter."
+      },
+      {
+        "id": "21-27",
+        "type": "S",
+        "fr": "Comment invitez-vous vos clients à laisser un avis aujourd’hui ?",
+        "en": "How do you currently invite customers to leave a review?"
+      },
+      {
+        "id": "21-28",
+        "type": "S",
+        "fr": "Est-ce que votre équipe demande déjà des avis ?",
+        "en": "Does your team already ask for reviews?"
+      },
+      {
+        "id": "21-29",
+        "type": "S",
+        "fr": "Le prix indiqué est de quinze euros, toutes taxes comprises.",
+        "en": "The listed price is fifteen euros including all taxes."
+      },
+      {
+        "id": "21-30",
+        "type": "S",
+        "fr": "Vous aviez un budget en tête ?",
+        "en": "Did you have a budget in mind?"
+      },
+      {
+        "id": "21-31",
+        "type": "S",
+        "fr": "Vous pouvez commencer avec une seule carte.",
+        "en": "You can start with one card."
+      },
+      {
+        "id": "21-32",
+        "type": "S",
+        "fr": "Où avez-vous placé votre code QR ?",
+        "en": "Where have you put your QR code?"
+      },
+      {
+        "id": "21-33",
+        "type": "S",
+        "fr": "La carte peut compléter votre affichage, si vous avez besoin d’un support au comptoir.",
+        "en": "The card can supplement your sign if you need something at the counter."
+      },
+      {
+        "id": "21-34",
+        "type": "R",
+        "fr": "J’hésite à en prendre plusieurs.",
+        "en": "I’m hesitant to get several.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "21-35",
+        "type": "R",
+        "fr": "Qu’est-ce qui serait le plus pratique pour votre équipe ?",
+        "en": "What would be most convenient for your team?",
+        "role": "You"
+      },
+      {
+        "id": "21-36",
+        "type": "R",
+        "fr": "Une seule carte à la caisse, pour commencer.",
+        "en": "Just one card at the checkout to start.",
+        "role": "Shopkeeper"
+      },
+      {
+        "id": "21-37",
+        "type": "R",
+        "fr": "Très bien. Pour une carte, le prix est de quinze euros.",
+        "en": "Great. For one card, the price is fifteen euros.",
+        "role": "You"
+      }
+    ],
+    "grammar": {
+      "title": "Proposing a trial with a real condition",
+      "notes": "Use the present after ‘if’ for a realistic choice, and another present-tense clause for the offer. Changing the subject lets you express their preference and your shared next step.",
+      "examples": [
+        {
+          "fr": "Si vous voulez essayer, on peut commencer par une carte.",
+          "en": "If you want to try it, we can start with one card."
+        },
+        {
+          "fr": "Si le comptoir vous convient, on peut la poser ici.",
+          "en": "If the counter works for you, we can put it here."
+        }
+      ]
+    },
+    "quiz": {
+      "prompt": "The owner wants to try one card at the counter. Confirm the practice price.",
+      "options": [
+        {
+          "fr": "Pour une carte, le prix est de quinze euros.",
+          "en": "For one card, the price is fifteen euros."
+        },
+        {
+          "fr": "Pour deux cartes, je prépare un devis.",
+          "en": "For two cards, I’ll prepare a quote."
+        },
+        {
+          "fr": "Souhaitez-vous une carte pour chaque boutique ?",
+          "en": "Would you like a card for each shop?"
+        }
+      ],
+      "correct": 0,
+      "explanation": "Confirm the one-card price before proposing any further order."
+    }
+  }
+]
