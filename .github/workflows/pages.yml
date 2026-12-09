@@ -3,6 +3,7 @@ name: Validate and publish French course
 on:
   push:
     branches: [main, next-learning-dashboard]
+    paths-ignore: [DEVELOPMENT_PLAN.md]
   pull_request:
     branches: [main]
   workflow_dispatch:

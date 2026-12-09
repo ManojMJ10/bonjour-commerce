@@ -20,7 +20,7 @@ export const browserSpeech: SpeechProvider = {
       return;
     }
     const voices = this.voices();
-    const voice = voices.find((entry) => entry.voiceURI === voiceURI) ?? voices[0];
+    const voice = voices.find((entry) => entry.voiceURI === voiceURI) ?? voices.find((entry) => locale(entry) === "fr-fr");
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = voice?.lang.replace(/_/g, "-") ?? "fr-FR";
     utterance.rate = speed === "slow" ? 0.72 : 1;

@@ -98,3 +98,61 @@ test("Select text, save and review a card, finish a quiz, and reload progress", 
   await page.getByRole("button", { name: "All cards (1)" }).click();
   await expect(page.getByText("une boutique", { exact: true })).toBeVisible();
 });
+
+test("All 30 lessons have working lesson and scenario routes", async ({ page }) => {
+  test.setTimeout(60_000);
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  const { lessons } = await import("../lib/course");
+  expect(lessons).toHaveLength(30);
+  const ids = lessons.flatMap((lesson) => lesson.items.map((item) => item.id));
+  expect(new Set(ids).size).toBe(ids.length);
+  await page.goto("./");
+
+  for (const [index, lesson] of lessons.entries()) {
+    const number = index + 1;
+    const kinds = new Set(lesson.items.map((item) => item.type));
+    expect([...kinds].sort()).toEqual(["P", "R", "S", "V"]);
+    expect(lesson.quiz.options).toHaveLength(3);
+    expect(lesson.quiz.options[lesson.quiz.correct].fr.length).toBeGreaterThan(0);
+    await page.goto("./#day/" + number);
+    await expect(page.getByRole("heading", { name: lesson.title, exact: true })).toBeVisible();
+    await expect(page.getByRole("heading", { name: lesson.grammar.title, exact: true })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Quick quiz", exact: true })).toBeVisible();
+    await page.getByRole("link", { name: "Situations", exact: true }).click();
+    await expect(page.getByRole("button", { name: "Reveal reply" }).first()).toBeVisible();
+  }
+  expect(errors).toEqual([]);
+});
+
+test("Existing progress is recovered and a selected word can be saved on its own", async ({ page }) => {
+  await page.addInitScript(() => {
+    if (localStorage.getItem("bonjour-commerce-v1")) return;
+    localStorage.setItem("bonjour-commerce-v1", JSON.stringify({
+      last: 30, complete: [2, 1], voice: "", speed: "0.74",
+      deck: { "fr:un commerce": { fr: "un commerce", en: "a shop", due: 0, streak: 1 } },
+    }));
+  });
+  await page.goto("./");
+  await expect(page.getByRole("heading", { name: "Final shop simulation" })).toBeVisible();
+  await expect(page.getByRole("progressbar", { name: "Completed lessons" })).toHaveJSProperty("value", 2);
+  await page.getByRole("button", { name: "WEEK 1 The first visit" }).click();
+  await page.getByRole("link", { name: "Day 1, The first hello, completed" }).click();
+  await expect(page.getByRole("button", { name: "Completed", exact: true })).toBeVisible();
+  await page.locator("[data-french]").filter({ hasText: /^une boutique$/ }).evaluate((element) => {
+    const range = document.createRange();
+    range.setStart(element.firstChild!, 4);
+    range.setEnd(element.firstChild!, 12);
+    const selection = window.getSelection()!;
+    selection.removeAllRanges();
+    selection.addRange(range);
+  });
+  await page.getByRole("button", { name: "Study selected text" }).click();
+  await expect(page.getByRole("dialog").locator("[lang=fr]")).toHaveText("boutique");
+  await page.getByRole("textbox", { name: "English meaning" }).fill("shop");
+  await page.getByRole("button", { name: "Add to flashcards" }).click();
+  await page.getByRole("link", { name: "Flashcards", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Due (2)" })).toBeVisible();
+  await page.getByRole("button", { name: "Next card" }).click();
+  await expect(page.getByText("boutique", { exact: true })).toBeVisible();
+});

@@ -1,15 +1,46 @@
 # Bonjour Commerce
 
-French for Business is a 30-day beginner-to-intermediate course for approaching shopkeepers, demonstrating Google review cards, discussing an offer, and following up. Prices and services in the course are practice examples.
+[Open the course](https://manojmj10.github.io/bonjour-commerce/)
 
-This development branch starts with a working Day 1. See [the development plan](DEVELOPMENT_PLAN.md) for milestones.
+A 30-day beginner-to-intermediate French for Business course for approaching shopkeepers, demonstrating Google review cards, discussing an offer, and following up. Each lesson has bilingual expressions, grammar, a sales dialogue, role-play, and a four-question quiz. The prices and services in the course are practice examples.
 
-## Run or validate
+The course offers searchable Vocabulary, Sentences, and Phrases tabs, plus Situations and Flashcards. Highlight French text or use an expression’s bookmark button to listen and save it. Each expression has normal and slow controls. The app prefers a French (France) voice available through the browser’s Web Speech API. Audio settings let you choose an installed French voice. Progress, quiz best scores, and the deck stay in the current browser and carry over from the previous release on the same origin.
 
-Install Node.js 22 or newer and npm. Run `npm ci` and `npm run dev`, then open `http://localhost:3000`. Use `npm run lint`, `npm run typecheck`, and `npm run build` to validate the application. After building, install Playwright Chromium with `npx playwright install chromium` and run `npm test` with Python 3 available.
+## Install and run
 
-## Deploy
+Use Node.js 22 or newer and npm. Clone the GitHub repository, enter the checkout, and run:
 
-The repository uses GitHub Actions as its Pages publishing source. Push to `main` to run validation and publish the static Next.js export. The workflow supplies the repository path as `NEXT_PUBLIC_BASE_PATH`. For a static host serving at the domain root, leave that environment variable unset and publish the generated `out/` directory.
+```sh
+npm ci
+npm run dev
+```
 
-Progress and flashcards are saved in the current browser. Pronunciation uses Web Speech voices installed on the learner’s device.
+Open `http://localhost:3000`. No API keys or paid services are required.
+
+## Validate
+
+Run these commands from the checkout. Playwright also needs Python 3 to serve the static export during tests.
+
+```sh
+npm run lint
+npm run typecheck
+npm run build
+npx playwright install chromium
+npm test
+```
+
+GitHub Actions runs the checks on the validation branch, pull requests, and deployments. The browser suite tests all 30 lessons, the mobile drawer, both speech speeds through the Web Speech interface, flashcards, quizzes, and existing browser data.
+
+## Deploy to GitHub Pages
+
+In the repository’s **Settings → Pages**, choose **GitHub Actions** as the source. Push to `main` or run **Validate and publish French course** from **Actions**. The workflow builds and tests the static Next.js export before publishing it. It derives `NEXT_PUBLIC_BASE_PATH` from the repository name for project Pages. For a static host serving at the domain root, leave that variable unset, run `npm run build`, and publish `out/`. For a custom Pages domain or an account-level Pages repository served at the domain root, set the workflow’s base path to an empty string and adjust the preview copy step to serve `out/` directly.
+
+## Architecture
+
+- `content/lessons.json` holds the course. `lib/course.ts` defines the typed lesson model and indexes expressions for search and study.
+- `components/dashboard.tsx` owns navigation and learning state. `components/activities.tsx` renders quizzes, libraries, dialogues, and flashcards. `components/study.tsx` provides selection, audio controls, and the flashcard editor.
+- `lib/progress.ts` defines the progress store and the browser implementation. A future Supabase integration can sync the same data model after authentication while retaining the browser store for offline use.
+- `lib/speech.ts` defines the speech provider used by the dashboard. An Azure Speech provider can implement that interface using a server-side audio or token endpoint.
+- The typed lesson and dialogue model defines the input for future OpenAI practice features. Add those features behind a separate server endpoint with private credentials. This static site ships with scripted role-play and uses the quiz answer key for scoring.
+
+[Development plan](DEVELOPMENT_PLAN.md)
