@@ -9,3 +9,8 @@
 - Store and publish the source on the user's GitHub repository through GitHub Pages. Perform development and validation without writing project files to the user's computer. Use a validation branch for unverified changes.
 - Update DEVELOPMENT_PLAN.md as milestones are verified. Test navigation, responsive behavior, speech, quizzes, flashcards, and persistence. Require lint, type checking, and production build checks before publication.
 - Keep README.md current with installation, testing, and deployment instructions.
+
+- Use the master prompt’s lesson order and four weekly modules. Plan 30–45 minutes per lesson, with at least 15 relevant vocabulary entries, 10 practical sentences, bilingual examples, IPA guidance, revision, grammar, varied exercises, speaking practice, a checklist, and weekly and final assessments.
+- Keep the dashboard calendar, study streak and time, progress reporting, global search, theme and text preferences, printable lessons, downloadable revision vocabulary, and opt-in study reminders. Use measured learning activity for statistics.
+- Keep the product module and conversations focused on realistic French shop visits and NFC/QR review cards. Include a natural range of shop types and owner responses.
+- Keep learner microphone recordings on device for replay. Automatic assessment, AI coaching, authenticated cross-device persistence, and provider credentials belong to future integrations. Use explicit availability feedback for browser-dependent features.

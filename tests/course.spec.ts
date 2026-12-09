@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("Day 1 lesson, libraries, seller role-play, and responsive navigation", async ({ page }) => {
-  await page.goto("./");
+  await page.goto("./#day/1");
   await expect(page.getByRole("heading", { name: "Greetings and polite expressions" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Polite questions with vous" })).toBeVisible();
   await page.getByRole("link", { name: "Vocabulary", exact: true }).click();
@@ -52,7 +52,7 @@ test("Speech dispatches the French (France) voice at normal and slow speeds", as
     });
     Object.defineProperty(window, "speechRequests", { value: requests });
   });
-  await page.goto("./");
+  await page.goto("./#day/1");
   await page.locator("#lesson-expressions").getByRole("button", { name: "Play un commerce", exact: true }).click();
   await page.locator("#lesson-expressions").getByRole("button", { name: "Play slowly un commerce", exact: true }).click();
   const requests = await page.evaluate(() => Reflect.get(window, "speechRequests"));
@@ -63,8 +63,8 @@ test("Speech dispatches the French (France) voice at normal and slow speeds", as
 });
 
 test("Select text, save and review a card, finish a quiz, and reload progress", async ({ page }) => {
-  await page.goto("./");
-  await page.locator("[data-french]").filter({ hasText: /^une boutique$/ }).evaluate((element) => {
+  await page.goto("./#day/1");
+  await page.locator("#lesson-expressions [data-french]").filter({ hasText: /^une boutique$/ }).evaluate((element) => {
     const range = document.createRange();
     range.selectNodeContents(element);
     const selection = window.getSelection()!;
@@ -77,7 +77,7 @@ test("Select text, save and review a card, finish a quiz, and reload progress", 
   await page.getByRole("link", { name: "Flashcards", exact: true }).click();
   await page.getByRole("button", { name: "Reveal meaning" }).click();
   await expect(page.getByText("a shop", { exact: true })).toBeVisible();
-  await page.getByRole("button", { name: "Got it" }).click();
+  await page.getByRole("button", { name: "Good", exact: true }).click();
   await expect(page.getByText("You’re caught up", { exact: false })).toBeVisible();
   await page.getByRole("link", { name: "Lesson", exact: true }).click();
   const quiz = page.locator("section").filter({ has: page.getByRole("heading", { name: "Quick quiz", exact: true }) });
@@ -107,12 +107,14 @@ test("All 30 lessons have working lesson and scenario routes", async ({ page }) 
   expect(lessons).toHaveLength(30);
   const ids = lessons.flatMap((lesson) => lesson.items.map((item) => item.id));
   expect(new Set(ids).size).toBe(ids.length);
-  await page.goto("./");
+  await page.goto("./#day/1");
 
   for (const [index, lesson] of lessons.entries()) {
     const number = index + 1;
     const kinds = new Set(lesson.items.map((item) => item.type));
     expect([...kinds].sort()).toEqual(["P", "R", "S", "V"]);
+    expect(lesson.items.filter((item) => item.type === "V").length).toBeGreaterThanOrEqual(15);
+    expect(lesson.items.filter((item) => item.type === "S").length).toBeGreaterThanOrEqual(10);
     expect(lesson.quiz.options).toHaveLength(3);
     expect(lesson.quiz.options[lesson.quiz.correct].fr.length).toBeGreaterThan(0);
     await page.goto("./#day/" + number);
@@ -139,7 +141,7 @@ test("Existing progress is recovered and a selected word can be saved on its own
   await page.getByRole("button", { name: "WEEK 1 French foundations" }).click();
   await page.getByRole("link", { name: "Day 1, Greetings and polite expressions, completed" }).click();
   await expect(page.getByRole("button", { name: "Completed", exact: true })).toBeVisible();
-  await page.locator("[data-french]").filter({ hasText: /^une boutique$/ }).evaluate((element) => {
+  await page.locator("#lesson-expressions [data-french]").filter({ hasText: /^une boutique$/ }).evaluate((element) => {
     const range = document.createRange();
     range.setStart(element.firstChild!, 4);
     range.setEnd(element.firstChild!, 12);
@@ -155,4 +157,52 @@ test("Existing progress is recovered and a selected word can be saved on its own
   await expect(page.getByRole("button", { name: "Due (2)" })).toBeVisible();
   await page.getByRole("button", { name: "Next card" }).click();
   await expect(page.getByText("boutique", { exact: true })).toBeVisible();
+});
+
+test("Dashboard, theme, searchable lessons, demo, and exam routes work", async ({ page }) => {
+  await page.goto("./");
+  await expect(page.getByRole("heading", { name: "French for Business", exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: /^Open day/ })).toHaveCount(30);
+  await page.getByRole("button", { name: "Use dark mode" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.getByRole("link", { name: "Search the course" }).click();
+  await page.getByRole("searchbox", { name: "Search the course" }).fill("technical questions");
+  await expect(page.getByRole("link", { name: "Day 23 · Answering technical questions" })).toBeVisible();
+  await page.getByRole("link", { name: "Product demo", exact: true }).click();
+  await page.getByRole("button", { name: "Next demo step" }).click();
+  await expect(page.getByRole("heading", { name: "Try NFC", exact: true })).toBeVisible();
+  await page.getByRole("link", { name: "Daily examinations", exact: true }).click();
+  await page.getByRole("button", { name: "Day 30 · Final practical" }).click();
+  await expect(page.getByRole("heading", { name: "Final practical examination" })).toBeVisible();
+  await expect(page.getByText("Question 1 of 7")).toBeVisible();
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+});
+
+test("Study checklist, listening practice, CSV download, and microphone playback are functional", async ({ page, context }) => {
+  await context.grantPermissions(["microphone"]);
+  await page.goto("./#day/1");
+  const check = page.getByRole("checkbox", { name: "Practiced the seller’s role" });
+  await check.check();
+  await expect(check).toBeChecked();
+  const exercise = page.locator("#lesson-practice");
+  await expect(exercise.getByRole("button", { name: "Play dictation prompt", exact: true })).toBeVisible();
+  await exercise.getByRole("textbox", { name: "Your French answer" }).fill("Une phrase différente");
+  await exercise.getByRole("button", { name: "Check answer" }).click();
+  await expect(exercise.getByText("Compare your answer with the model")).toBeVisible();
+  await exercise.getByRole("button", { name: "Match vocabulary" }).click();
+  await expect(exercise.getByRole("combobox")).toHaveCount(3);
+  const download = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Download revision sheet" }).click();
+  expect((await download).suggestedFilename()).toBe("bonjour-commerce-day-1.csv");
+  await page.locator("#lesson-expressions").getByRole("button", { name: "Study un commerce", exact: true }).click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.locator(".phonetic")).toHaveText(/\/.+\//);
+  await dialog.getByRole("button", { name: "Start recording" }).click();
+  await expect(dialog.getByRole("button", { name: "Stop recording" })).toBeVisible();
+  await dialog.getByRole("button", { name: "Stop recording" }).click();
+  await expect(dialog.locator("audio")).toHaveAttribute("src", /^blob:/);
+  await dialog.getByRole("button", { name: "Close dialog" }).click();
+  await page.reload();
+  await expect(check).toBeChecked();
 });

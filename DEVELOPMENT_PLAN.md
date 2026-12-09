@@ -6,5 +6,5 @@
 - [x] Verify Day 1 in GitHub Actions before expanding the curriculum. [Day 1 validation](https://github.com/ManojMJ10/bonjour-commerce/actions/runs/48335729189)
 - [x] Integrate Days 2–30 with dedicated grammar and applied quiz questions.
 - [x] Align all four weeks and daily vocabulary and sentence counts with the master prompt.
-- [ ] Complete the dashboard, structured practice, pronunciation tools, and references.
+- [x] Complete the dashboard, structured practice, pronunciation tools, and revision exports.
 - [ ] Verify full course, lint, type checks, production export, and Pages deployment.

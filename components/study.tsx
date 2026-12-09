@@ -1,31 +1,39 @@
 "use client";
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { Bookmark, BookmarkCheck, Square, Turtle, Volume2, X } from "lucide-react";
-import { normalize, lookup, type Expression } from "@/lib/course";
+import { Bookmark, BookmarkCheck, Pause, Play, RotateCcw, Square, Turtle, Volume2, X } from "lucide-react";
+import { normalize, lookup, usageFor, type Expression } from "@/lib/course";
 import type { Speed } from "@/lib/speech";
+import { phonetics, pronunciationTip } from "@/lib/pronunciation";
+import { RecordingPractice } from "./recording";
 
 type StudyActions = {
-  play: (text: string, speed: Speed) => void;
-  playing: { text: string; speed: Speed } | null;
+  play: (text: string, speed: Speed, repeat?: number) => void;
+  togglePause: () => void;
+  english: boolean;
+  playing: { text: string; speed: Speed; paused: boolean } | null;
   study: (item: Expression) => void;
   saved: (text: string) => boolean;
 };
 
 export const StudyContext = createContext<StudyActions | null>(null);
 
-export function AudioControls({ fr }: { fr: string }) {
-  const { play, playing } = useContext(StudyContext)!;
+export function AudioControls({ fr, label }: { fr: string; label?: string }) {
+  const { play, playing, togglePause } = useContext(StudyContext)!;
   return <span className="audio-controls">
     {(["normal", "slow"] as const).map((speed) => {
       const active = playing?.text === fr && playing.speed === speed;
       const Icon = active ? Square : speed === "normal" ? Volume2 : Turtle;
-      const label = (active ? "Stop" : speed === "normal" ? "Play" : "Play slowly") + " " + fr;
+      const name = (active ? "Stop" : speed === "normal" ? "Play" : "Play slowly") + " " + (label ?? fr);
       return <button key={speed} type="button" className="icon-btn audio"
-        onClick={() => play(fr, speed)} aria-label={label} title={label}>
+        onClick={() => play(fr, speed)} aria-label={name} title={name}>
         <Icon size={17} aria-hidden="true" />
       </button>;
     })}
+    {playing?.text === fr && <button className="icon-btn audio" type="button" onClick={togglePause}
+      aria-label={playing.paused ? "Resume audio" : "Pause audio"} title={playing.paused ? "Resume audio" : "Pause audio"}>
+      {playing.paused ? <Play size={16} /> : <Pause size={16} />}
+    </button>}
   </span>;
 }
 
@@ -33,17 +41,20 @@ export function French({ children }: { children: string }) {
   return <span className="french" lang="fr" data-french>{children}</span>;
 }
 
-export function ExpressionRow({ item, day, showEnglish = true }: {
-  item: Expression; day?: number; showEnglish?: boolean;
+export function ExpressionRow({ item, day, showEnglish, phonetic = false }: {
+  item: Expression; day?: number; showEnglish?: boolean; phonetic?: boolean;
 }) {
-  const { study, saved } = useContext(StudyContext)!;
+  const { study, saved, english } = useContext(StudyContext)!;
+  const translation = showEnglish ?? english;
+  const ipa = phonetic ? phonetics(item.fr) : undefined;
   const isSaved = saved(item.fr);
   const Icon = isSaved ? BookmarkCheck : Bookmark;
   return <div className="expression-row">
     <div className="min-w-0">
       <div className="row-french"><French>{item.fr}</French><AudioControls fr={item.fr} /></div>
-      {(showEnglish || day) && <div className="expression-meta">
-        {showEnglish && <span>{item.en}</span>}
+      {(translation || day || ipa) && <div className="expression-meta">
+        {translation && <span>{item.en}</span>}
+        {ipa && <span className="phonetic">/{ipa}/</span>}
         {day && <span className="day-tag">Day {day}</span>}
       </div>}
     </div>
@@ -82,11 +93,21 @@ export function Modal({ title, children, close }: { title: string; children: Rea
 export function StudyDialog({ item, close, save, remove }: {
   item: Expression; close: () => void; save: (item: Expression) => void; remove: (fr: string) => void;
 }) {
-  const { saved } = useContext(StudyContext)!;
+  const { saved, play } = useContext(StudyContext)!;
+  const ipa = phonetics(item.fr);
+  const { example, gender, theme } = usageFor(item.fr);
   const [english, setEnglish] = useState(item.en);
   const isSaved = saved(item.fr);
   return <Modal title="Study expression" close={close}>
-    <p className="row-french my-5"><French>{item.fr}</French><AudioControls fr={item.fr} /></p>
+    <div className="study-expression">
+      <p className="row-french"><French>{item.fr}</French><AudioControls fr={item.fr} /></p>
+      {ipa && <p className="phonetic" title="Computer-generated IPA guide">/{ipa}/</p>}
+      <p className="muted">{pronunciationTip(item.fr)}</p>
+      {(gender || theme) && <p className="expression-meta">{[gender, theme].filter(Boolean).join(" · ")}</p>}
+      {example && <ExpressionRow item={example} showEnglish />}
+      <button className="btn small" type="button" onClick={() => play(item.fr, "normal", 3)}><RotateCcw size={15} /> Repeat three times</button>
+    </div>
+    <RecordingPractice />
     <form className="grid gap-4" onSubmit={(event) => {
       event.preventDefault();
       save({ fr: item.fr, en: english.trim() });
